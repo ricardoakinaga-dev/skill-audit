@@ -1,0 +1,58 @@
+{
+  "capture_type": "normalized_successful_read_only_queries_plus_frozen_raw_attempts",
+  "observed_at": "2026-08-28T04:13:12.381394+00:00",
+  "note": "The raw GitHub API endpoint became rate-limited after the initial successful queries. Raw content responses and current API failures are retained. Values below are a normalized ledger of successful earlier read-only queries, not a replacement for raw API payloads.",
+  "successful_query_facts": {
+    "ricardoakinaga-dev/everything-claude-code": {
+      "fork": true,
+      "parent": "affaan-m/ECC",
+      "source": "affaan-m/ECC",
+      "license": "MIT",
+      "head": "1e8c7e7994223e0ff337d1626cd08e04a1ae67ed",
+      "pushed_at": "2026-05-23T09:34:54Z"
+    },
+    "affaan-m/ECC": {
+      "fork": false,
+      "license": "MIT",
+      "head": "5eddf1a3ffd311423be2d4ba7d26f7209c91b033",
+      "pushed_at": "2026-08-28T01:14:39Z"
+    },
+    "ricardoakinaga-dev/engineering-framework": {
+      "fork": false,
+      "license": null,
+      "head": "bb4b5a345f605ed00a29a7b2177b1bdac80f9e69",
+      "first_commit": "3c351b5182e8e0b9ec81892d71fafe87be311422"
+    },
+    "ricardoakinaga-dev/orchestrate": {
+      "fork": false,
+      "license": null,
+      "head": "848640d04a8ca973a8d9dff16602152e3e49b31b",
+      "first_commit": "848640d04a8ca973a8d9dff16602152e3e49b31b"
+    },
+    "ricardoakinaga-dev/gauntlet-loop": {
+      "fork": false,
+      "license": null,
+      "head": "1122176db6375e3000db015495fec05377f5e792",
+      "first_commit": "1122176db6375e3000db015495fec05377f5e792"
+    },
+    "ricardoakinaga-dev/skills": {
+      "fork": true,
+      "parent": "n8n-io/skills",
+      "license": "Apache-2.0",
+      "head": "046c330c9308bbfc54ceab1adbe3d8fc6bebc8fa"
+    },
+    "ricardoakinaga-dev/andrej-karpathy-skills": {
+      "fork": true,
+      "parent": "multica-ai/andrej-karpathy-skills",
+      "license": null,
+      "head": "2c606141…",
+      "head_exactness": "abbreviated observation; verify before reuse"
+    },
+    "ricardoakinaga-dev/antigravity-awesome-skills": {
+      "fork": true,
+      "parent": "sickn33/agentic-awesome-skills",
+      "license": "MIT",
+      "head": "07da49560037490a199d304e9f3a5c6ae1862f57"
+    }
+  }
+}

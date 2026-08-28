@@ -1,0 +1,23 @@
+flowchart TD
+  A[User request] --> B{Scale and risk classification}
+  B -->|SMALL| C[Direct execution]
+  B -->|MEDIUM| D[Select specialists + targeted verification]
+  B -->|LARGE / cross-domain| E[engineering-framework]
+  E --> F{Independent parallel lanes justified?}
+  F -->|yes| G[orchestrate]
+  F -->|no| H[Sequential specialists]
+  G --> I[Artifacts + unresolved conflicts]
+  H --> I
+  D --> J[Implementation]
+  C --> J
+  I --> J
+  J --> K[verification-loop]
+  K --> L{Required gates pass?}
+  L -->|no| M[Bounded repair: classify failure]
+  M --> N{Progress?}
+  N -->|no / repeat| O[Escalate or stop BLOCKED/FAILED]
+  N -->|yes| K
+  L -->|yes and high bar| P[gauntlet-loop]
+  P --> Q{PASS?}
+  Q -->|yes| R[Handoff with evidence]
+  Q -->|no| M

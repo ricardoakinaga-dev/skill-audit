@@ -1,0 +1,2802 @@
+{
+  "schema_version": "1.0",
+  "observed_at": "2026-08-28T04:20:31.632824+00:00",
+  "workspace": "/home/ricardo/Área de trabalho/skill-audit",
+  "scope": {
+    "primary": [
+      "/home/ricardo/.codex/skills/.system",
+      "/home/ricardo/.codex/skills",
+      "/home/ricardo/.agents/skills"
+    ],
+    "comparison_only": [
+      "/home/ricardo/.claude/.agents/skills",
+      "/home/ricardo/.claude/skills"
+    ],
+    "discovery_unit": "direct child directory containing SKILL.md",
+    "source_files_unchanged": true
+  },
+  "runtime": {
+    "codex_version": {
+      "status": "VERIFIED",
+      "exit_status": 0,
+      "stdout": "codex-cli 0.150.1",
+      "stderr": ""
+    },
+    "config": {
+      "path": "/home/ricardo/.codex/config.toml",
+      "status": "VERIFIED",
+      "sections": [
+        "[plugins.\"github@openai-curated\"]",
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-connect-desk\"]",
+        "[projects.\"/home/ricardo\"]",
+        "[projects.\"/home/ricardo/.openclaw/workspace\"]",
+        "[projects.\"/home/ricardo/.openclaw/workspace/tchumi-adventure\"]",
+        "[projects.\"/home/ricardo/tchumi-adventures\"]",
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-harness\"]",
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-master-rag\"]",
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-me\"]",
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-agent-secretary\"]",
+        "[projects.\"/home/ricardo/Área de trabalho/cvg-instagram\"]",
+        "[projects.\"/home/ricardo/Área de trabalho/somente_conteudo_institucional\"]",
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-his-v4\"]",
+        "[projects.\"/home/ricardo/cvg-his-v4\"]",
+        "[projects.\"/home/ricardo/Área de trabalho/tchumitchumi_draw\"]",
+        "[projects.\"/home/ricardo/Área de trabalho/cvg_trainee_vet\"]",
+        "[projects.\"/home/ricardo/Área de trabalho/cvg-diagnostic-hub\"]",
+        "[projects.\"/home/ricardo/Área de trabalho/cvg-agent-secretary-v2\"]",
+        "[projects.\"/home/ricardo/Área de trabalho/skill-audit\"]",
+        "[notice]",
+        "[notice.model_migrations]",
+        "[features]",
+        "[profiles.strict]",
+        "[profiles.yolo]",
+        "[agents]",
+        "[agents.explorer]",
+        "[agents.reviewer]",
+        "[agents.docs_researcher]",
+        "[mcp_servers.playwright]",
+        "[mcp_servers.context7]",
+        "[mcp_servers.exa]",
+        "[mcp_servers.github]",
+        "[mcp_servers.memory]",
+        "[mcp_servers.sequential-thinking]",
+        "[mcp_servers.canva]",
+        "[mcp_servers.gbrain]",
+        "[mcp_servers.openaiDeveloperDocs]",
+        "[tui.model_availability_nux]"
+      ],
+      "keys_by_section": {
+        "[root]": [
+          "approval_policy",
+          "approvals_reviewer",
+          "model",
+          "model_reasoning_effort",
+          "notify",
+          "persistent_instructions",
+          "sandbox_mode",
+          "service_tier",
+          "web_search"
+        ],
+        "[plugins.\"github@openai-curated\"]": [
+          "enabled"
+        ],
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-connect-desk\"]": [
+          "approval_policy",
+          "sandbox_mode",
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/.openclaw/workspace\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/.openclaw/workspace/tchumi-adventure\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/tchumi-adventures\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-harness\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-master-rag\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-me\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-agent-secretary\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/Área de trabalho/cvg-instagram\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/Área de trabalho/somente_conteudo_institucional\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/.openclaw/workspace/cvg-his-v4\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/cvg-his-v4\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/Área de trabalho/tchumitchumi_draw\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/Área de trabalho/cvg_trainee_vet\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/Área de trabalho/cvg-diagnostic-hub\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/Área de trabalho/cvg-agent-secretary-v2\"]": [
+          "trust_level"
+        ],
+        "[projects.\"/home/ricardo/Área de trabalho/skill-audit\"]": [
+          "trust_level"
+        ],
+        "[notice]": [
+          "fast_default_opt_out",
+          "hide_full_access_warning"
+        ],
+        "[features]": [
+          "multi_agent"
+        ],
+        "[profiles.strict]": [
+          "approval_policy",
+          "sandbox_mode",
+          "web_search"
+        ],
+        "[profiles.yolo]": [
+          "approval_policy",
+          "sandbox_mode",
+          "web_search"
+        ],
+        "[agents]": [
+          "max_depth",
+          "max_threads"
+        ],
+        "[agents.explorer]": [
+          "config_file",
+          "description"
+        ],
+        "[agents.reviewer]": [
+          "config_file",
+          "description"
+        ],
+        "[agents.docs_researcher]": [
+          "config_file",
+          "description"
+        ],
+        "[mcp_servers.playwright]": [
+          "args",
+          "command",
+          "startup_timeout_sec"
+        ],
+        "[mcp_servers.context7]": [
+          "args",
+          "command",
+          "startup_timeout_sec"
+        ],
+        "[mcp_servers.exa]": [
+          "url"
+        ],
+        "[mcp_servers.github]": [
+          "args",
+          "command",
+          "startup_timeout_sec"
+        ],
+        "[mcp_servers.memory]": [
+          "args",
+          "command",
+          "startup_timeout_sec"
+        ],
+        "[mcp_servers.sequential-thinking]": [
+          "args",
+          "command",
+          "startup_timeout_sec"
+        ],
+        "[mcp_servers.canva]": [
+          "startup_timeout_sec",
+          "tool_timeout_sec",
+          "url"
+        ],
+        "[mcp_servers.gbrain]": [
+          "bearer_token_env_var",
+          "url"
+        ],
+        "[mcp_servers.openaiDeveloperDocs]": [
+          "url"
+        ]
+      },
+      "raw_values_intentionally_omitted": true
+    }
+  },
+  "roots": [
+    {
+      "path": "/home/ricardo/.codex/skills/.system",
+      "kind": "codex-system",
+      "exists": true,
+      "direct_skill_directories": [
+        "imagegen",
+        "openai-docs",
+        "plugin-creator",
+        "review-agent",
+        "skill-creator",
+        "skill-installer"
+      ],
+      "file_count_recursive": 61,
+      "total_bytes_recursive": 386185
+    },
+    {
+      "path": "/home/ricardo/.codex/skills",
+      "kind": "codex-user-root",
+      "exists": true,
+      "direct_skill_directories": [
+        "elevenlabs-api",
+        "engineering-framework",
+        "gauntlet-loop",
+        "graphic-creation",
+        "orchestrate",
+        "vps-truth-source"
+      ],
+      "file_count_recursive": 205,
+      "total_bytes_recursive": 2673599
+    },
+    {
+      "path": "/home/ricardo/.agents/skills",
+      "kind": "agents-user-root",
+      "exists": true,
+      "direct_skill_directories": [
+        "api-design",
+        "article-writing",
+        "backend-patterns",
+        "bun-runtime",
+        "claude-api",
+        "coding-standards",
+        "content-engine",
+        "crosspost",
+        "deep-research",
+        "dmux-workflows",
+        "documentation-lookup",
+        "e2e-testing",
+        "engineering-framework",
+        "eval-harness",
+        "everything-claude-code",
+        "exa-search",
+        "fal-ai-media",
+        "frontend-patterns",
+        "frontend-slides",
+        "investor-materials",
+        "investor-outreach",
+        "market-research",
+        "nextjs-turbopack",
+        "security-review",
+        "strategic-compact",
+        "tdd-workflow",
+        "verification-loop",
+        "video-editing",
+        "x-api"
+      ],
+      "file_count_recursive": 170,
+      "total_bytes_recursive": 2068611
+    }
+  ],
+  "skills": [
+    {
+      "skill_directory_name": "api-design",
+      "installed_path": "/home/ricardo/.agents/skills/api-design/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "api-design",
+        "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs.",
+        "origin": "ECC"
+      },
+      "name": "api-design",
+      "description": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/api-design/agents/openai.yaml",
+        "bytes": 247,
+        "lines": 7,
+        "sha256": "e823a4342b02b5410aae18a3c3ad351d8a73b206b59f1446dc04c43c4944c2dd",
+        "allow_implicit_invocation": true,
+        "display_name": "API Design",
+        "short_description": "REST API design patterns and best practices",
+        "has_dependencies_section": false
+      },
+      "bytes": 13110,
+      "lines": 523,
+      "words": 1614,
+      "sha256": "d2b090c4319e030fddb576950400724ff12ccb285083a540b6afb62431185d25",
+      "mtime": "2026-04-22T04:19:07.135286+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 13357,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 66,
+        "code_fences": 24,
+        "absolute_terms": 6,
+        "when_to_activate_terms": 2,
+        "runtime_specific_terms": 6,
+        "tool_reference_terms": 0,
+        "loop_terms": 2
+      }
+    },
+    {
+      "skill_directory_name": "article-writing",
+      "installed_path": "/home/ricardo/.agents/skills/article-writing/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "article-writing",
+        "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
+        "origin": "ECC"
+      },
+      "name": "article-writing",
+      "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/article-writing/agents/openai.yaml",
+        "bytes": 288,
+        "lines": 7,
+        "sha256": "b1b9f188acefe3811ffbf4998c6eee95776e90c00cbebba40a6773f88ffa9eb4",
+        "allow_implicit_invocation": true,
+        "display_name": "Article Writing",
+        "short_description": "Write long-form content in a supplied voice without sounding templated",
+        "has_dependencies_section": false
+      },
+      "bytes": 2914,
+      "lines": 79,
+      "words": 448,
+      "sha256": "068e9aa2bc7e7e63b396a5df7c50b8b68fa338d3ad1f66012757cde6b41fb7bd",
+      "mtime": "2026-04-22T04:19:07.139663+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 3202,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 11,
+        "code_fences": 0,
+        "absolute_terms": 6,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "backend-patterns",
+      "installed_path": "/home/ricardo/.agents/skills/backend-patterns/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "backend-patterns",
+        "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.",
+        "origin": "ECC"
+      },
+      "name": "backend-patterns",
+      "description": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/backend-patterns/agents/openai.yaml",
+        "bytes": 259,
+        "lines": 7,
+        "sha256": "6a56b16e6ea055931bc38979c12279e7cd3ac7d3440bdd8fa1dc3152d003d36b",
+        "allow_implicit_invocation": true,
+        "display_name": "Backend Patterns",
+        "short_description": "API design, database, and server-side patterns",
+        "has_dependencies_section": false
+      },
+      "bytes": 13837,
+      "lines": 598,
+      "words": 1654,
+      "sha256": "952e95fd7e8d0b17f13835dde8067d7dd2abd019e6e17821d5ebf913113c589e",
+      "mtime": "2026-04-22T04:19:07.143897+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 14096,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 26,
+        "code_fences": 16,
+        "absolute_terms": 1,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 1
+      }
+    },
+    {
+      "skill_directory_name": "bun-runtime",
+      "installed_path": "/home/ricardo/.agents/skills/bun-runtime/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "bun-runtime",
+        "description": "Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support.",
+        "origin": "ECC"
+      },
+      "name": "bun-runtime",
+      "description": "Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/bun-runtime/agents/openai.yaml",
+        "bytes": 246,
+        "lines": 7,
+        "sha256": "7e118790707006a543e3105cb3269c41dc98e601182dce4c7160867a934adb1a",
+        "allow_implicit_invocation": true,
+        "display_name": "Bun Runtime",
+        "short_description": "Bun as runtime, package manager, bundler, and test runner",
+        "has_dependencies_section": false
+      },
+      "bytes": 2596,
+      "lines": 84,
+      "words": 386,
+      "sha256": "2929d1f227962d86bfb2f0e45efd81590cfc90aeaad5b449f4630207e4e07204",
+      "mtime": "2026-04-22T04:19:07.148328+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 2842,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "scripts/tests,"
+      ],
+      "signals": {
+        "headings": 11,
+        "code_fences": 5,
+        "absolute_terms": 0,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "claude-api",
+      "installed_path": "/home/ricardo/.agents/skills/claude-api/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "claude-api",
+        "description": "Anthropic Claude API patterns for Python and TypeScript. Covers Messages API, streaming, tool use, vision, extended thinking, batches, prompt caching, and Claude Agent SDK. Use when building applications with the Claude API or Anthropic SDKs.",
+        "origin": "ECC"
+      },
+      "name": "claude-api",
+      "description": "Anthropic Claude API patterns for Python and TypeScript. Covers Messages API, streaming, tool use, vision, extended thinking, batches, prompt caching, and Claude Agent SDK. Use when building applications with the Claude API or Anthropic SDKs.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/claude-api/agents/openai.yaml",
+        "bytes": 279,
+        "lines": 7,
+        "sha256": "9e299d10017641404b0dbe45aa493a8d5c9ff4447c20ed7f7e1e34a898c1261a",
+        "allow_implicit_invocation": true,
+        "display_name": "Claude API",
+        "short_description": "Anthropic Claude API patterns and SDKs",
+        "has_dependencies_section": false
+      },
+      "bytes": 8493,
+      "lines": 337,
+      "words": 930,
+      "sha256": "5092a3ce7e6bceb8f3ef2f0d12d292509183651c0f1b66fb56f514dba35a7525",
+      "mtime": "2026-04-22T04:19:07.152391+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 8772,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 30,
+        "code_fences": 15,
+        "absolute_terms": 5,
+        "when_to_activate_terms": 2,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 7,
+        "loop_terms": 4
+      }
+    },
+    {
+      "skill_directory_name": "coding-standards",
+      "installed_path": "/home/ricardo/.agents/skills/coding-standards/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "coding-standards",
+        "description": "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns.",
+        "origin": "ECC"
+      },
+      "name": "coding-standards",
+      "description": "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/coding-standards/agents/openai.yaml",
+        "bytes": 261,
+        "lines": 7,
+        "sha256": "5661a2691330e2a64e41d2c38638809eeeafb44a62d3a5d434fdc234ad3bb235",
+        "allow_implicit_invocation": true,
+        "display_name": "Coding Standards",
+        "short_description": "Universal coding standards and best practices",
+        "has_dependencies_section": false
+      },
+      "bytes": 12697,
+      "lines": 549,
+      "words": 1698,
+      "sha256": "9407b2ba396656a09026fac8cf4caa73de789bf303fcc2cd20f83a0c3c087812",
+      "mtime": "2026-04-22T04:19:07.156555+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 12958,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 42,
+        "code_fences": 26,
+        "absolute_terms": 7,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "content-engine",
+      "installed_path": "/home/ricardo/.agents/skills/content-engine/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "content-engine",
+        "description": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
+        "origin": "ECC"
+      },
+      "name": "content-engine",
+      "description": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/content-engine/agents/openai.yaml",
+        "bytes": 274,
+        "lines": 7,
+        "sha256": "b10df9a30a5a1c5f55db66c63abba26258681330a0989d36ad24183d0f4c8bd2",
+        "allow_implicit_invocation": true,
+        "display_name": "Content Engine",
+        "short_description": "Turn one idea into platform-native social and content outputs",
+        "has_dependencies_section": false
+      },
+      "bytes": 4358,
+      "lines": 131,
+      "words": 695,
+      "sha256": "a64c6df93125b77c7199df086e4aedeecae0ea578d30e8c2ac73f9957688b52c",
+      "mtime": "2026-04-22T04:19:07.160820+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 4632,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 16,
+        "code_fences": 0,
+        "absolute_terms": 9,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "crosspost",
+      "installed_path": "/home/ricardo/.agents/skills/crosspost/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "crosspost",
+        "description": "Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use when the user wants to distribute content across social platforms.",
+        "origin": "ECC"
+      },
+      "name": "crosspost",
+      "description": "Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Never posts identical content cross-platform. Use when the user wants to distribute content across social platforms.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/crosspost/agents/openai.yaml",
+        "bytes": 300,
+        "lines": 7,
+        "sha256": "1c7a7b605194ce953e63c58481bdcbfb425f412c982cb3f9c250c4d96d6a7b1c",
+        "allow_implicit_invocation": true,
+        "display_name": "Crosspost",
+        "short_description": "Multi-platform content distribution with native adaptation",
+        "has_dependencies_section": false
+      },
+      "bytes": 3435,
+      "lines": 111,
+      "words": 570,
+      "sha256": "4c130ad682003589622dccae004f6180a472648179919ec23677aef1b743b5a4",
+      "mtime": "2026-04-22T04:19:07.164958+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 3735,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 16,
+        "code_fences": 0,
+        "absolute_terms": 14,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "deep-research",
+      "installed_path": "/home/ricardo/.agents/skills/deep-research/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "deep-research",
+        "description": "Multi-source deep research using firecrawl and exa MCPs. Searches the web, synthesizes findings, and delivers cited reports with source attribution. Use when the user wants thorough research on any topic with evidence and citations.",
+        "origin": "ECC"
+      },
+      "name": "deep-research",
+      "description": "Multi-source deep research using firecrawl and exa MCPs. Searches the web, synthesizes findings, and delivers cited reports with source attribution. Use when the user wants thorough research on any topic with evidence and citations.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/deep-research/agents/openai.yaml",
+        "bytes": 281,
+        "lines": 7,
+        "sha256": "cb877e559cfe405d0e12bfc9bcaef657ab05a30ef698e6f3e486e39c5e0a6d2d",
+        "allow_implicit_invocation": true,
+        "display_name": "Deep Research",
+        "short_description": "Multi-source deep research with firecrawl and exa MCPs",
+        "has_dependencies_section": false
+      },
+      "bytes": 4582,
+      "lines": 155,
+      "words": 669,
+      "sha256": "2d631427fc9aba27a318735f930bdb49f5c6ce416506340025eac01648f1df09",
+      "mtime": "2026-04-22T04:19:07.169287+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 4863,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 21,
+        "code_fences": 7,
+        "absolute_terms": 3,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 5,
+        "tool_reference_terms": 11,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "dmux-workflows",
+      "installed_path": "/home/ricardo/.agents/skills/dmux-workflows/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "dmux-workflows",
+        "description": "Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when running multiple agent sessions in parallel or coordinating multi-agent development workflows.",
+        "origin": "ECC"
+      },
+      "name": "dmux-workflows",
+      "description": "Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when running multiple agent sessions in parallel or coordinating multi-agent development workflows.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/dmux-workflows/agents/openai.yaml",
+        "bytes": 250,
+        "lines": 7,
+        "sha256": "d5ecc9ae0a22f951b0d30f8ab7704d144b52bc86d0a5779ba17e6c20927619b2",
+        "allow_implicit_invocation": true,
+        "display_name": "dmux Workflows",
+        "short_description": "Multi-agent orchestration with dmux",
+        "has_dependencies_section": false
+      },
+      "bytes": 4718,
+      "lines": 144,
+      "words": 726,
+      "sha256": "06343029c1ae3b08f585a3d7826e782066e0ad3d1e0173cc98c969a380137e90",
+      "mtime": "2026-04-22T04:19:07.173747+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 4968,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "../feature-auth",
+        "../feature-billing"
+      ],
+      "signals": {
+        "headings": 29,
+        "code_fences": 7,
+        "absolute_terms": 1,
+        "when_to_activate_terms": 2,
+        "runtime_specific_terms": 22,
+        "tool_reference_terms": 5,
+        "loop_terms": 1
+      }
+    },
+    {
+      "skill_directory_name": "documentation-lookup",
+      "installed_path": "/home/ricardo/.agents/skills/documentation-lookup/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "documentation-lookup",
+        "description": "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma).",
+        "origin": "ECC"
+      },
+      "name": "documentation-lookup",
+      "description": "Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code examples, or when the user names a framework (e.g. React, Next.js, Prisma).",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/documentation-lookup/agents/openai.yaml",
+        "bytes": 241,
+        "lines": 7,
+        "sha256": "c233dedf863282cc5990ad87b9667028f63dcdce3f8946eb6d09d1eacfe12bcc",
+        "allow_implicit_invocation": true,
+        "display_name": "Documentation Lookup",
+        "short_description": "Fetch up-to-date library docs via Context7 MCP",
+        "has_dependencies_section": false
+      },
+      "bytes": 4900,
+      "lines": 90,
+      "words": 718,
+      "sha256": "89cc655f72a5e3a947e88b7bae419c068f9ea34101b3fc9e7129184432b507cd",
+      "mtime": "2026-04-22T04:19:07.178248+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 5141,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 13,
+        "code_fences": 0,
+        "absolute_terms": 4,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 9,
+        "tool_reference_terms": 11,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "e2e-testing",
+      "installed_path": "/home/ricardo/.agents/skills/e2e-testing/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "e2e-testing",
+        "description": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies.",
+        "origin": "ECC"
+      },
+      "name": "e2e-testing",
+      "description": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/e2e-testing/agents/openai.yaml",
+        "bytes": 234,
+        "lines": 7,
+        "sha256": "5f50508a300616d77f39dc50a51de10cabd05ef7ae770e7948ef6c28f340cdf2",
+        "allow_implicit_invocation": true,
+        "display_name": "E2E Testing",
+        "short_description": "Playwright end-to-end testing",
+        "has_dependencies_section": false
+      },
+      "bytes": 8065,
+      "lines": 326,
+      "words": 817,
+      "sha256": "f84ae93c159bf6ecef5a60c9735dc82d96bc5f977ef52eb71678b66722acf684",
+      "mtime": "2026-04-22T04:19:07.182353+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 8299,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "../../pages/ItemsPage'",
+        "tests/",
+        "tests/e2e',",
+        "tests/e2e/feature.spec.ts:45",
+        "tests/search.spec.ts"
+      ],
+      "signals": {
+        "headings": 23,
+        "code_fences": 16,
+        "absolute_terms": 2,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 18,
+        "tool_reference_terms": 3,
+        "loop_terms": 1
+      }
+    },
+    {
+      "skill_directory_name": "engineering-framework",
+      "installed_path": "/home/ricardo/.agents/skills/engineering-framework/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "engineering-framework",
+        "description": "Structure and execute substantial software engineering work through adaptive discovery, specification, planning, implementation, verification, audit, and recovery. Use for new systems, significant features, refactors, migrations, brownfield or legacy work, incidents, audits, and long-running agentic projects. Do not use for a trivial isolated edit when direct inspection and one focused check are sufficient."
+      },
+      "name": "engineering-framework",
+      "description": "Structure and execute substantial software engineering work through adaptive discovery, specification, planning, implementation, verification, audit, and recovery. Use for new systems, significant features, refactors, migrations, brownfield or legacy work, incidents, audits, and long-running agentic projects. Do not use for a trivial isolated edit when direct inspection and one focused check are sufficient.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/engineering-framework/agents/openai.yaml",
+        "bytes": 321,
+        "lines": 7,
+        "sha256": "886f7d9f55623b27f829f2186d899bdeec42daf094b5a1e71accf35bda2ad226",
+        "allow_implicit_invocation": true,
+        "display_name": "Engineering Framework",
+        "short_description": "Engineering OS for verifiable agentic software",
+        "has_dependencies_section": false
+      },
+      "bytes": 11413,
+      "lines": 109,
+      "words": 1519,
+      "sha256": "07bd0b05f21561bd8380eecc54a89a96cfcd472b77b6f76b44dfbb149eaff784",
+      "mtime": "2026-08-22T02:03:29.154991+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        ".agent",
+        "agents",
+        "assets",
+        "docs",
+        "evals",
+        "examples",
+        "references",
+        "scripts",
+        "tests"
+      ],
+      "file_count_recursive": 113,
+      "total_bytes_recursive": 1863903,
+      "extension_counts": {
+        ".json": 36,
+        ".jsonl": 3,
+        ".md": 50,
+        ".py": 21,
+        ".pyc": 1,
+        ".yaml": 1,
+        "[no-extension]": 1
+      },
+      "references": [
+        "references/00-framework-kernel.md",
+        "references/01-adaptive-engineering.md",
+        "references/02-project-detection.md",
+        "references/03-lifecycle-gates.md",
+        "references/04-discovery-engine.md",
+        "references/05-prd-engine.md",
+        "references/06-spec-engine.md",
+        "references/07-execplan-engine.md",
+        "references/08-build-engine.md",
+        "references/09-verification-quality.md",
+        "references/10-testing-strategy.md",
+        "references/11-runtime-state.md",
+        "references/12-session-recovery.md",
+        "references/13-audit-evolution.md",
+        "references/14-operational-modes.md",
+        "references/15-risk-engine.md",
+        "references/16-security-engineering.md",
+        "references/17-data-migrations.md",
+        "references/18-codex-instruction-model.md",
+        "references/19-context-engineering.md",
+        "references/20-agent-orchestration.md",
+        "references/21-traceability.md",
+        "references/contracts.json",
+        "scripts/doctor.py"
+      ],
+      "signals": {
+        "headings": 8,
+        "code_fences": 1,
+        "absolute_terms": 28,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 3,
+        "tool_reference_terms": 0,
+        "loop_terms": 9
+      }
+    },
+    {
+      "skill_directory_name": "eval-harness",
+      "installed_path": "/home/ricardo/.agents/skills/eval-harness/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "eval-harness",
+        "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles",
+        "origin": "ECC",
+        "tools": "Read, Write, Edit, Bash, Grep, Glob"
+      },
+      "name": "eval-harness",
+      "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/eval-harness/agents/openai.yaml",
+        "bytes": 255,
+        "lines": 7,
+        "sha256": "6f2c19eb59062ca776286c2f6a6a7f1b552b4f927a2b48de888a7dbb2eeec6bd",
+        "allow_implicit_invocation": true,
+        "display_name": "Eval Harness",
+        "short_description": "Eval-driven development with pass/fail criteria",
+        "has_dependencies_section": false
+      },
+      "bytes": 5515,
+      "lines": 236,
+      "words": 795,
+      "sha256": "0bc29828b0b20c57f1d0904fab2f046155aae9e6d9cf1d7587dd8776a8747f3d",
+      "mtime": "2026-04-22T04:19:07.186507+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 5770,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 40,
+        "code_fences": 13,
+        "absolute_terms": 2,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 3,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "everything-claude-code",
+      "installed_path": "/home/ricardo/.agents/skills/everything-claude-code/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "everything-claude-code-conventions",
+        "description": "Development conventions and patterns for everything-claude-code. JavaScript project with conventional commits."
+      },
+      "name": "everything-claude-code-conventions",
+      "description": "Development conventions and patterns for everything-claude-code. JavaScript project with conventional commits.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/everything-claude-code/agents/openai.yaml",
+        "bytes": 310,
+        "lines": 6,
+        "sha256": "6d32ffdf7ae1ed8eb3d6b2899b611e0a884ae8f808781975c1cdb30fdcb746a2",
+        "allow_implicit_invocation": true,
+        "display_name": "Everything Claude Code",
+        "short_description": "Repo-specific patterns and workflows for everything-claude-code",
+        "has_dependencies_section": false
+      },
+      "bytes": 11348,
+      "lines": 442,
+      "words": 1452,
+      "sha256": "f3d3984ea3d05a632379408dfe91974ab0c7d890e0a86115650b48b47274cbfc",
+      "mtime": "2026-04-22T04:19:07.191866+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 11658,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "../components/Button'",
+        "scripts/",
+        "scripts/*.js",
+        "scripts/*.sh",
+        "scripts/hooks/",
+        "scripts/hooks/*.js",
+        "tests/hooks/",
+        "tests/hooks/*.test.js"
+      ],
+      "signals": {
+        "headings": 38,
+        "code_fences": 20,
+        "absolute_terms": 5,
+        "when_to_activate_terms": 4,
+        "runtime_specific_terms": 14,
+        "tool_reference_terms": 8,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "exa-search",
+      "installed_path": "/home/ricardo/.agents/skills/exa-search/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "exa-search",
+        "description": "Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with Exa's neural search engine.",
+        "origin": "ECC"
+      },
+      "name": "exa-search",
+      "description": "Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people lookup, or AI-powered deep research with Exa's neural search engine.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/exa-search/agents/openai.yaml",
+        "bytes": 275,
+        "lines": 7,
+        "sha256": "18d9192807a79d0ab90cd12aa3e09587056d9cf46e96446ed185c65e45728af7",
+        "allow_implicit_invocation": true,
+        "display_name": "Exa Search",
+        "short_description": "Neural search via Exa MCP for web, code, and companies",
+        "has_dependencies_section": false
+      },
+      "bytes": 4815,
+      "lines": 170,
+      "words": 667,
+      "sha256": "284d5c438457c4aeb1636e2b79cfa73c03c0365f4f698214a0a222991f893523",
+      "mtime": "2026-04-22T04:19:07.196766+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 5090,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 22,
+        "code_fences": 12,
+        "absolute_terms": 6,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 5,
+        "tool_reference_terms": 16,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "fal-ai-media",
+      "installed_path": "/home/ricardo/.agents/skills/fal-ai-media/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "fal-ai-media",
+        "description": "Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, or audio with AI.",
+        "origin": "ECC"
+      },
+      "name": "fal-ai-media",
+      "description": "Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling, Veo 3), text-to-speech (CSM-1B), and video-to-audio (ThinkSound). Use when the user wants to generate images, videos, or audio with AI.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/fal-ai-media/agents/openai.yaml",
+        "bytes": 255,
+        "lines": 7,
+        "sha256": "6a56e4a015c71e175ab5db7e6ca6856997948192013c3448974255f4245ddd10",
+        "allow_implicit_invocation": true,
+        "display_name": "fal.ai Media",
+        "short_description": "AI image, video, and audio generation via fal.ai",
+        "has_dependencies_section": false
+      },
+      "bytes": 6856,
+      "lines": 277,
+      "words": 914,
+      "sha256": "86f110798171367784c0b83e45d8f4202fcc3d590e980c6ec7e82d0212fa7aff",
+      "mtime": "2026-04-22T04:19:07.200872+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 7111,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 29,
+        "code_fences": 14,
+        "absolute_terms": 3,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 8,
+        "tool_reference_terms": 0,
+        "loop_terms": 1
+      }
+    },
+    {
+      "skill_directory_name": "frontend-patterns",
+      "installed_path": "/home/ricardo/.agents/skills/frontend-patterns/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "frontend-patterns",
+        "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.",
+        "origin": "ECC"
+      },
+      "name": "frontend-patterns",
+      "description": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/frontend-patterns/agents/openai.yaml",
+        "bytes": 251,
+        "lines": 7,
+        "sha256": "8b21415748f7b5cb0f289f1f2c4cad934ef4cee1cdaa6306dbf2d7754b1ca8ec",
+        "allow_implicit_invocation": true,
+        "display_name": "Frontend Patterns",
+        "short_description": "React and Next.js patterns and best practices",
+        "has_dependencies_section": false
+      },
+      "bytes": 14773,
+      "lines": 642,
+      "words": 1602,
+      "sha256": "dd04a1c02503036ee7f4d649c9b7b75d2e6954a94d6f464faedfa992701d1978",
+      "mtime": "2026-04-22T04:19:07.205339+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 15024,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 24,
+        "code_fences": 15,
+        "absolute_terms": 6,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "frontend-slides",
+      "installed_path": "/home/ricardo/.agents/skills/frontend-slides/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "frontend-slides",
+        "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+        "origin": "ECC"
+      },
+      "name": "frontend-slides",
+      "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/frontend-slides/agents/openai.yaml",
+        "bytes": 285,
+        "lines": 7,
+        "sha256": "fdd034896d93b37fee64b603533ace70dabec82ad0b8cf570b1fcd2b79015cc5",
+        "allow_implicit_invocation": true,
+        "display_name": "Frontend Slides",
+        "short_description": "Create distinctive HTML slide decks and convert PPTX to web",
+        "has_dependencies_section": false
+      },
+      "bytes": 6558,
+      "lines": 184,
+      "words": 986,
+      "sha256": "da378954096f51844ab9214d6ae30f317d7f5373af41fbc7e989d20518adb9b8",
+      "mtime": "2026-04-22T04:19:07.210851+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 3,
+      "total_bytes_recursive": 15988,
+      "extension_counts": {
+        ".md": 2,
+        ".yaml": 1
+      },
+      "references": [
+        "assets/"
+      ],
+      "signals": {
+        "headings": 20,
+        "code_fences": 0,
+        "absolute_terms": 15,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 5,
+        "loop_terms": 1
+      }
+    },
+    {
+      "skill_directory_name": "investor-materials",
+      "installed_path": "/home/ricardo/.agents/skills/investor-materials/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "investor-materials",
+        "description": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs investor-facing documents, projections, use-of-funds tables, milestone plans, or materials that must stay internally consistent across multiple fundraising assets.",
+        "origin": "ECC"
+      },
+      "name": "investor-materials",
+      "description": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when the user needs investor-facing documents, projections, use-of-funds tables, milestone plans, or materials that must stay internally consistent across multiple fundraising assets.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/investor-materials/agents/openai.yaml",
+        "bytes": 300,
+        "lines": 7,
+        "sha256": "fae8c572e0edc7110f692e115d4ad7fa20d2d2852dead8dc366bfebdbf29b041",
+        "allow_implicit_invocation": true,
+        "display_name": "Investor Materials",
+        "short_description": "Create decks, memos, and financial materials from one source of truth",
+        "has_dependencies_section": false
+      },
+      "bytes": 2723,
+      "lines": 96,
+      "words": 429,
+      "sha256": "0541ac8ede8d39c59a646834481d0de86312e598331b86dc7027ece0def3c193",
+      "mtime": "2026-04-22T04:19:07.214972+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 3023,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 11,
+        "code_fences": 0,
+        "absolute_terms": 3,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "investor-outreach",
+      "installed_path": "/home/ricardo/.agents/skills/investor-outreach/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "investor-outreach",
+        "description": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outreach to angels, VCs, strategic investors, or accelerators and needs concise, personalized, investor-facing messaging.",
+        "origin": "ECC"
+      },
+      "name": "investor-outreach",
+      "description": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outreach to angels, VCs, strategic investors, or accelerators and needs concise, personalized, investor-facing messaging.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/investor-outreach/agents/openai.yaml",
+        "bytes": 300,
+        "lines": 7,
+        "sha256": "19346bc057d3bc264b48756afda509452253fc6df3396abdc8515019e666b22e",
+        "allow_implicit_invocation": true,
+        "display_name": "Investor Outreach",
+        "short_description": "Write concise, personalized outreach and follow-ups for fundraising",
+        "has_dependencies_section": false
+      },
+      "bytes": 2643,
+      "lines": 91,
+      "words": 441,
+      "sha256": "ab71ee37a1ff5f9b7f27908d33fc47f03e7897e6c87be3f8d7c0e4a8d73fefdd",
+      "mtime": "2026-04-22T04:19:07.218656+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 2943,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 11,
+        "code_fences": 0,
+        "absolute_terms": 2,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "market-research",
+      "installed_path": "/home/ricardo/.agents/skills/market-research/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "market-research",
+        "description": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use when the user wants market sizing, competitor comparisons, fund research, technology scans, or research that informs business decisions.",
+        "origin": "ECC"
+      },
+      "name": "market-research",
+      "description": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries. Use when the user wants market sizing, competitor comparisons, fund research, technology scans, or research that informs business decisions.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/market-research/agents/openai.yaml",
+        "bytes": 281,
+        "lines": 7,
+        "sha256": "42e1b1bf676506bc50027131cd8226b151f48a57551197308102dd01fd080943",
+        "allow_implicit_invocation": true,
+        "display_name": "Market Research",
+        "short_description": "Source-attributed market, competitor, and investor research",
+        "has_dependencies_section": false
+      },
+      "bytes": 2226,
+      "lines": 75,
+      "words": 330,
+      "sha256": "7ef3fa13d6272fd295eeb2aca9f6a2f09f6a8270cf33b0675fc5a0018cf6e406",
+      "mtime": "2026-04-22T04:19:07.223322+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 2507,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 10,
+        "code_fences": 0,
+        "absolute_terms": 0,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "nextjs-turbopack",
+      "installed_path": "/home/ricardo/.agents/skills/nextjs-turbopack/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "nextjs-turbopack",
+        "description": "Next.js 16+ and Turbopack — incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack.",
+        "origin": "ECC"
+      },
+      "name": "nextjs-turbopack",
+      "description": "Next.js 16+ and Turbopack — incremental bundling, FS caching, dev speed, and when to use Turbopack vs webpack.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/nextjs-turbopack/agents/openai.yaml",
+        "bytes": 242,
+        "lines": 7,
+        "sha256": "eae70fb66b6bcbc2df6137f4f1a7681a11391d45b333a282fa512864f36785e6",
+        "allow_implicit_invocation": true,
+        "display_name": "Next.js Turbopack",
+        "short_description": "Next.js 16+ and Turbopack dev bundler",
+        "has_dependencies_section": false
+      },
+      "bytes": 2162,
+      "lines": 44,
+      "words": 330,
+      "sha256": "f65da15aabeb9dca7ae08525739e72ab16e79a78ff4004f7cab6ad2de1c2a79b",
+      "mtime": "2026-04-22T04:19:07.227647+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 2404,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 7,
+        "code_fences": 1,
+        "absolute_terms": 2,
+        "when_to_activate_terms": 2,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "security-review",
+      "installed_path": "/home/ricardo/.agents/skills/security-review/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "security-review",
+        "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns.",
+        "origin": "ECC"
+      },
+      "name": "security-review",
+      "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/security-review/agents/openai.yaml",
+        "bytes": 288,
+        "lines": 7,
+        "sha256": "8db17bd13564ca240ed026ebb7aade83e7a8081cca30f90ec571d296481a5ad8",
+        "allow_implicit_invocation": true,
+        "display_name": "Security Review",
+        "short_description": "Comprehensive security checklist and vulnerability detection",
+        "has_dependencies_section": false
+      },
+      "bytes": 12234,
+      "lines": 495,
+      "words": 1681,
+      "sha256": "8cd029a9bdd8fdf35425039d41e896e343bf75063c4540365e3773c1e3d4009d",
+      "mtime": "2026-04-22T04:19:07.231893+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 12522,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 54,
+        "code_fences": 22,
+        "absolute_terms": 11,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 1,
+        "loop_terms": 12
+      }
+    },
+    {
+      "skill_directory_name": "strategic-compact",
+      "installed_path": "/home/ricardo/.agents/skills/strategic-compact/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "strategic-compact",
+        "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction.",
+        "origin": "ECC"
+      },
+      "name": "strategic-compact",
+      "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/strategic-compact/agents/openai.yaml",
+        "bytes": 257,
+        "lines": 7,
+        "sha256": "88acce453f917eda04f291533c1edb9722b00a37e94581dc30255028f65961b2",
+        "allow_implicit_invocation": true,
+        "display_name": "Strategic Compact",
+        "short_description": "Context management via strategic compaction",
+        "has_dependencies_section": false
+      },
+      "bytes": 4043,
+      "lines": 103,
+      "words": 573,
+      "sha256": "c83c4c9d60d30d508bbd2bf0c6ffa724b5fdac679addd4828b268892dc39dc1b",
+      "mtime": "2026-04-22T04:19:07.235938+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 4300,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 10,
+        "code_fences": 1,
+        "absolute_terms": 0,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 4,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "tdd-workflow",
+      "installed_path": "/home/ricardo/.agents/skills/tdd-workflow/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "tdd-workflow",
+        "description": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.",
+        "origin": "ECC"
+      },
+      "name": "tdd-workflow",
+      "description": "Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/tdd-workflow/agents/openai.yaml",
+        "bytes": 258,
+        "lines": 7,
+        "sha256": "ac132cb2dc93fa89181f8abe4067930ab215a440894be46fc5d0ebde7ee6185b",
+        "allow_implicit_invocation": true,
+        "display_name": "TDD Workflow",
+        "short_description": "Test-driven development with 80%+ coverage",
+        "has_dependencies_section": false
+      },
+      "bytes": 9787,
+      "lines": 410,
+      "words": 1261,
+      "sha256": "63249998befbdbbf2f7d2f089c9cd7a9912f26ddc8fdf04ab1248c82614b43ac",
+      "mtime": "2026-04-22T04:19:07.239783+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 10045,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 48,
+        "code_fences": 24,
+        "absolute_terms": 2,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 3,
+        "tool_reference_terms": 2,
+        "loop_terms": 1
+      }
+    },
+    {
+      "skill_directory_name": "verification-loop",
+      "installed_path": "/home/ricardo/.agents/skills/verification-loop/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "verification-loop",
+        "description": "A comprehensive verification system for Claude Code sessions.",
+        "origin": "ECC"
+      },
+      "name": "verification-loop",
+      "description": "A comprehensive verification system for Claude Code sessions.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/verification-loop/agents/openai.yaml",
+        "bytes": 256,
+        "lines": 7,
+        "sha256": "1907fd04fea5c83d15faf14acfc978de90076d4351341cf9259639aa0c3b7bd3",
+        "allow_implicit_invocation": true,
+        "display_name": "Verification Loop",
+        "short_description": "Build, test, lint, typecheck verification",
+        "has_dependencies_section": false
+      },
+      "bytes": 2491,
+      "lines": 126,
+      "words": 393,
+      "sha256": "01a9ae310ad4426bb05660dda6cefdeaac9513417585c09c8bb1b94738649a78",
+      "mtime": "2026-04-22T04:19:07.243466+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 2747,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 24,
+        "code_fences": 8,
+        "absolute_terms": 2,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 2,
+        "tool_reference_terms": 0,
+        "loop_terms": 12
+      }
+    },
+    {
+      "skill_directory_name": "video-editing",
+      "installed_path": "/home/ricardo/.agents/skills/video-editing/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "video-editing",
+        "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build video content.",
+        "origin": "ECC"
+      },
+      "name": "video-editing",
+      "description": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through FFmpeg, Remotion, ElevenLabs, fal.ai, and final polish in Descript or CapCut. Use when the user wants to edit video, cut footage, create vlogs, or build video content.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/video-editing/agents/openai.yaml",
+        "bytes": 283,
+        "lines": 7,
+        "sha256": "fbadeb7f5b2ac07b8e29d6c76dcceb81ae99513d8337082f2e00da81dc9c9227",
+        "allow_implicit_invocation": true,
+        "display_name": "Video Editing",
+        "short_description": "AI-assisted video editing for real footage",
+        "has_dependencies_section": false
+      },
+      "bytes": 9691,
+      "lines": 308,
+      "words": 1334,
+      "sha256": "daa74807d8a53d735392dedadafe2e91dbeba9266d57aa0691308dca106237ef",
+      "mtime": "2026-04-22T04:19:07.247210+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 9974,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 40,
+        "code_fences": 18,
+        "absolute_terms": 7,
+        "when_to_activate_terms": 2,
+        "runtime_specific_terms": 5,
+        "tool_reference_terms": 4,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "x-api",
+      "installed_path": "/home/ricardo/.agents/skills/x-api/SKILL.md",
+      "root_kind": "agents-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "x-api",
+        "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically.",
+        "origin": "ECC"
+      },
+      "name": "x-api",
+      "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.agents/skills/x-api/agents/openai.yaml",
+        "bytes": 279,
+        "lines": 7,
+        "sha256": "e715a452d00323711ee94bf1a0428fe13c14b8b12116edc153b9c1eac2681cef",
+        "allow_implicit_invocation": true,
+        "display_name": "X API",
+        "short_description": "X/Twitter API integration for posting, threads, and analytics",
+        "has_dependencies_section": false
+      },
+      "bytes": 6458,
+      "lines": 230,
+      "words": 727,
+      "sha256": "eeee3fc92c629ceba838bbc77a3af6d31fe6833416d5e7e2e217ed6b90144bb9",
+      "mtime": "2026-04-22T04:19:07.251049+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 6737,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 24,
+        "code_fences": 13,
+        "absolute_terms": 7,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 2,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "imagegen",
+      "installed_path": "/home/ricardo/.codex/skills/.system/imagegen/SKILL.md",
+      "root_kind": "codex-system",
+      "frontmatter": {
+        "present": true,
+        "name": "imagegen",
+        "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+      },
+      "name": "imagegen",
+      "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/.system/imagegen/agents/openai.yaml",
+        "bytes": 275,
+        "lines": 6,
+        "sha256": "9ca574af14580dc7a2a3dc37a1796d17f93cb8850be66501f0799ef8603e9dc0",
+        "allow_implicit_invocation": null,
+        "display_name": "Image Gen",
+        "short_description": "Generate or edit images for websites, games, and more",
+        "has_dependencies_section": false
+      },
+      "bytes": 19201,
+      "lines": 315,
+      "words": 2761,
+      "sha256": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
+      "mtime": "2026-08-21T22:33:20.576309+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "assets",
+        "references",
+        "scripts"
+      ],
+      "file_count_recursive": 12,
+      "total_bytes_recursive": 126364,
+      "extension_counts": {
+        ".md": 6,
+        ".png": 1,
+        ".py": 2,
+        ".svg": 1,
+        ".txt": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "assets/variants?",
+        "references/cli.md",
+        "references/codex-network.md",
+        "references/image-api.md",
+        "references/prompting.md",
+        "references/sample-prompts.md",
+        "scripts/image_gen.py"
+      ],
+      "signals": {
+        "headings": 23,
+        "code_fences": 5,
+        "absolute_terms": 61,
+        "when_to_activate_terms": 1,
+        "runtime_specific_terms": 5,
+        "tool_reference_terms": 34,
+        "loop_terms": 1
+      }
+    },
+    {
+      "skill_directory_name": "openai-docs",
+      "installed_path": "/home/ricardo/.codex/skills/.system/openai-docs/SKILL.md",
+      "root_kind": "codex-system",
+      "frontmatter": {
+        "present": true,
+        "name": "openai-docs",
+        "description": "Use for Codex models/pricing, scheduled tasks, skills, settings, setup, troubleshooting, customization, automations, and self-knowledge—including 'you,' 'your,' 'this app,' or 'this coding agent' when they refer to Codex—and for OpenAI APIs/products and ChatGPT Work. Also use for model choice/migration, prompting, SDKs, Responses, Realtime, agents, evals, and Chat/Work/Codex comparisons. Do not use for generic app/software tasks that merely mention Codex.",
+        "metadata": "",
+        "short-description": "Codex models/pricing, scheduled tasks, skills, settings, setup, troubleshooting, and self-knowledge; OpenAI APIs and ChatGPT Work. 'You'/'this app' means Codex only."
+      },
+      "name": "openai-docs",
+      "description": "Use for Codex models/pricing, scheduled tasks, skills, settings, setup, troubleshooting, customization, automations, and self-knowledge—including 'you,' 'your,' 'this app,' or 'this coding agent' when they refer to Codex—and for OpenAI APIs/products and ChatGPT Work. Also use for model choice/migration, prompting, SDKs, Responses, Realtime, agents, evals, and Chat/Work/Codex comparisons. Do not use for generic app/software tasks that merely mention Codex.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/.system/openai-docs/agents/openai.yaml",
+        "bytes": 370,
+        "lines": 6,
+        "sha256": "44b9efac6be1bae32d869aa2942fecbe4dcae82682ee03e4120f2f9b7d4658ec",
+        "allow_implicit_invocation": null,
+        "display_name": "OpenAI Docs",
+        "short_description": "OpenAI and Codex docs for models, skills, tasks, and setup",
+        "has_dependencies_section": false
+      },
+      "bytes": 5446,
+      "lines": 38,
+      "words": 701,
+      "sha256": "7cb8fa1b2a0c635b5c61ffe1da7b8594a7ea0fce5b71e8d523e2025d88b2a05e",
+      "mtime": "2026-08-21T22:33:20.577304+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "assets",
+        "references",
+        "scripts"
+      ],
+      "file_count_recursive": 17,
+      "total_bytes_recursive": 101626,
+      "extension_counts": {
+        ".cjs": 1,
+        ".md": 10,
+        ".mjs": 1,
+        ".png": 1,
+        ".svg": 1,
+        ".txt": 1,
+        ".yaml": 1,
+        "[no-extension]": 1
+      },
+      "references": [
+        "references/codex-self-knowledge.md",
+        "references/latest-model.md",
+        "references/mcp-diagnostics.md",
+        "references/model-migration.md",
+        "references/model-selection.md",
+        "references/official-docs.md",
+        "references/prompting-guide.md",
+        "references/upgrading-to-gpt-5p6-sol.md"
+      ],
+      "signals": {
+        "headings": 3,
+        "code_fences": 0,
+        "absolute_terms": 21,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 21,
+        "tool_reference_terms": 3,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "plugin-creator",
+      "installed_path": "/home/ricardo/.codex/skills/.system/plugin-creator/SKILL.md",
+      "root_kind": "codex-system",
+      "frontmatter": {
+        "present": true,
+        "name": "plugin-creator",
+        "description": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, valid manifest defaults, and personal-marketplace entries by default. Use when Codex needs to create a new personal plugin, add optional plugin structure, generate or update marketplace entries for plugin ordering and availability metadata, or update an existing local plugin during development with the CLI-driven cachebuster and reinstall flow."
+      },
+      "name": "plugin-creator",
+      "description": "Create and scaffold plugin directories for Codex with a required `.codex-plugin/plugin.json`, optional plugin folders/files, valid manifest defaults, and personal-marketplace entries by default. Use when Codex needs to create a new personal plugin, add optional plugin structure, generate or update marketplace entries for plugin ordering and availability metadata, or update an existing local plugin during development with the CLI-driven cachebuster and reinstall flow.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/.system/plugin-creator/agents/openai.yaml",
+        "bytes": 339,
+        "lines": 6,
+        "sha256": "fecaf35d692bd3d33d1a065648258d12e393afa9055d78adf6e57b42f4142f6d",
+        "allow_implicit_invocation": null,
+        "display_name": "Plugin Creator",
+        "short_description": "Scaffold plugins and marketplace entries",
+        "has_dependencies_section": false
+      },
+      "bytes": 11467,
+      "lines": 249,
+      "words": 1451,
+      "sha256": "71b95b8219644f95d633721e7f7cd3c469edfc8fe50f8415d400dfb2d74bc7b9",
+      "mtime": "2026-08-21T22:33:20.581514+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "assets",
+        "references",
+        "scripts"
+      ],
+      "file_count_recursive": 11,
+      "total_bytes_recursive": 68366,
+      "extension_counts": {
+        ".md": 3,
+        ".png": 1,
+        ".py": 5,
+        ".svg": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "../skill-creator/scripts/quick_validate.py",
+        "assets/",
+        "references/installing-and-updating.md",
+        "references/plugin-json-spec.md",
+        "scripts/",
+        "scripts/create_basic_plugin.py",
+        "scripts/read_marketplace_name.py",
+        "scripts/update_plugin_cachebuster.py",
+        "scripts/validate_plugin.py"
+      ],
+      "signals": {
+        "headings": 12,
+        "code_fences": 11,
+        "absolute_terms": 31,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 18,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "review-agent",
+      "installed_path": "/home/ricardo/.codex/skills/.system/review-agent/SKILL.md",
+      "root_kind": "codex-system",
+      "frontmatter": {
+        "present": true,
+        "name": "review-agent",
+        "description": "Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review instructions."
+      },
+      "name": "review-agent",
+      "description": "Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review instructions.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/.system/review-agent/agents/openai.yaml",
+        "bytes": 252,
+        "lines": 6,
+        "sha256": "4d867a46d15e36ac880176484aae160f59855340c6059b2ea6ab9fbc9af084de",
+        "allow_implicit_invocation": false,
+        "display_name": "Review Agent",
+        "short_description": "Find actionable bugs in code changes",
+        "has_dependencies_section": false
+      },
+      "bytes": 2661,
+      "lines": 57,
+      "words": 418,
+      "sha256": "07079efd0dc76f05fade424e5dfb048dce1de2df7626e1a4f56292a4f3f92228",
+      "mtime": "2026-08-21T22:33:20.582022+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 2913,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 3,
+        "code_fences": 0,
+        "absolute_terms": 6,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "skill-creator",
+      "installed_path": "/home/ricardo/.codex/skills/.system/skill-creator/SKILL.md",
+      "root_kind": "codex-system",
+      "frontmatter": {
+        "present": true,
+        "name": "skill-creator",
+        "description": "Create or update a Codex skill with appropriately scoped instructions and any needed supporting resources.",
+        "metadata": "",
+        "short-description": "Create or update a skill"
+      },
+      "name": "skill-creator",
+      "description": "Create or update a Codex skill with appropriately scoped instructions and any needed supporting resources.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/.system/skill-creator/agents/openai.yaml",
+        "bytes": 183,
+        "lines": 5,
+        "sha256": "d07d21b93fcf3d4dc8d9a3399c05fc226a49a333a96d3e1c68b451b8dd9eade6",
+        "allow_implicit_invocation": null,
+        "display_name": "Skill Creator",
+        "short_description": "Create or update a skill",
+        "has_dependencies_section": false
+      },
+      "bytes": 15311,
+      "lines": 229,
+      "words": 2069,
+      "sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66",
+      "mtime": "2026-08-21T22:33:20.582124+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "assets",
+        "references",
+        "scripts"
+      ],
+      "file_count_recursive": 9,
+      "total_bytes_recursive": 53096,
+      "extension_counts": {
+        ".md": 2,
+        ".png": 1,
+        ".py": 3,
+        ".svg": 1,
+        ".txt": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "assets/",
+        "assets/font.ttf",
+        "assets/frontend-template/",
+        "assets/logo.png",
+        "assets/slides.pptx",
+        "references/",
+        "references/api_docs.md",
+        "references/aws.md",
+        "references/ooxml.md](references/ooxml.md",
+        "references/openai_yaml.md](references/openai_yaml.md",
+        "references/policies.md",
+        "references/redlining.md](references/redlining.md",
+        "references/schema.md",
+        "scripts/",
+        "scripts/generate_openai_yaml.py",
+        "scripts/init_skill.py",
+        "scripts/quick_validate.py",
+        "scripts/rotate_pdf.py"
+      ],
+      "signals": {
+        "headings": 17,
+        "code_fences": 10,
+        "absolute_terms": 43,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 8,
+        "tool_reference_terms": 3,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "skill-installer",
+      "installed_path": "/home/ricardo/.codex/skills/.system/skill-installer/SKILL.md",
+      "root_kind": "codex-system",
+      "frontmatter": {
+        "present": true,
+        "name": "skill-installer",
+        "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+        "metadata": "",
+        "short-description": "Install curated skills from openai/skills or other repos"
+      },
+      "name": "skill-installer",
+      "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/.system/skill-installer/agents/openai.yaml",
+        "bytes": 221,
+        "lines": 5,
+        "sha256": "5ce223d8b1070b82c42298538f1b8d376f788eb9e7a42a987e8c094070d73f0e",
+        "allow_implicit_invocation": null,
+        "display_name": "Skill Installer",
+        "short_description": "Install curated skills from openai/skills or other repos",
+        "has_dependencies_section": false
+      },
+      "bytes": 3367,
+      "lines": 58,
+      "words": 443,
+      "sha256": "d68b77e5bbb34dedab89d134da52855f140fc4b4299b80104f534e3b9e98f8ee",
+      "mtime": "2026-08-21T22:33:20.587634+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "assets",
+        "scripts"
+      ],
+      "file_count_recursive": 9,
+      "total_bytes_recursive": 33803,
+      "extension_counts": {
+        ".md": 1,
+        ".png": 1,
+        ".py": 3,
+        ".pyc": 1,
+        ".svg": 1,
+        ".txt": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "scripts/install-skill-from-github.py",
+        "scripts/list-skills.py"
+      ],
+      "signals": {
+        "headings": 5,
+        "code_fences": 0,
+        "absolute_terms": 0,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 2,
+        "tool_reference_terms": 13,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "elevenlabs-api",
+      "installed_path": "/home/ricardo/.codex/skills/elevenlabs-api/SKILL.md",
+      "root_kind": "codex-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "elevenlabs-api",
+        "description": "Integrate with the ElevenLabs API for text-to-speech, speech-to-text, voice selection, and audio generation workflows. Use when a project needs narration, voiceover MP3 files, transcripts, subtitles, or backend-safe ElevenLabs integration without exposing API keys in frontend code.",
+        "metadata": "",
+        "short-description": "ElevenLabs voice and audio API integration"
+      },
+      "name": "elevenlabs-api",
+      "description": "Integrate with the ElevenLabs API for text-to-speech, speech-to-text, voice selection, and audio generation workflows. Use when a project needs narration, voiceover MP3 files, transcripts, subtitles, or backend-safe ElevenLabs integration without exposing API keys in frontend code.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/elevenlabs-api/agents/openai.yaml",
+        "bytes": 272,
+        "lines": 8,
+        "sha256": "b5cccc9451a7b6904bcf0d2c88321f88c932552278db80f2cf11602330e678f2",
+        "allow_implicit_invocation": true,
+        "display_name": "ElevenLabs API",
+        "short_description": "Voice, narration, and audio API integration",
+        "has_dependencies_section": false
+      },
+      "bytes": 2861,
+      "lines": 96,
+      "words": 340,
+      "sha256": "378aa447612e8c499820698033c63f81c8998280017889b3f758e72566645467",
+      "mtime": "2026-05-03T22:49:39.126271+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "scripts"
+      ],
+      "file_count_recursive": 4,
+      "total_bytes_recursive": 6793,
+      "extension_counts": {
+        ".md": 1,
+        ".py": 1,
+        ".sh": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "scripts/tts.py"
+      ],
+      "signals": {
+        "headings": 5,
+        "code_fences": 5,
+        "absolute_terms": 1,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 1,
+        "tool_reference_terms": 1,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "engineering-framework",
+      "installed_path": "/home/ricardo/.codex/skills/engineering-framework/SKILL.md",
+      "root_kind": "codex-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "engineering-framework",
+        "description": "Structure and execute substantial software engineering work through adaptive discovery, specification, planning, implementation, verification, audit, and recovery. Use for new systems, significant features, refactors, migrations, brownfield or legacy work, incidents, audits, and long-running agentic projects. Do not use for a trivial isolated edit when direct inspection and one focused check are sufficient."
+      },
+      "name": "engineering-framework",
+      "description": "Structure and execute substantial software engineering work through adaptive discovery, specification, planning, implementation, verification, audit, and recovery. Use for new systems, significant features, refactors, migrations, brownfield or legacy work, incidents, audits, and long-running agentic projects. Do not use for a trivial isolated edit when direct inspection and one focused check are sufficient.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/engineering-framework/agents/openai.yaml",
+        "bytes": 321,
+        "lines": 7,
+        "sha256": "886f7d9f55623b27f829f2186d899bdeec42daf094b5a1e71accf35bda2ad226",
+        "allow_implicit_invocation": true,
+        "display_name": "Engineering Framework",
+        "short_description": "Engineering OS for verifiable agentic software",
+        "has_dependencies_section": false
+      },
+      "bytes": 11413,
+      "lines": 109,
+      "words": 1519,
+      "sha256": "07bd0b05f21561bd8380eecc54a89a96cfcd472b77b6f76b44dfbb149eaff784",
+      "mtime": "2026-08-22T02:03:29.154991+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        ".agent",
+        "agents",
+        "assets",
+        "docs",
+        "evals",
+        "examples",
+        "references",
+        "scripts",
+        "tests"
+      ],
+      "file_count_recursive": 119,
+      "total_bytes_recursive": 2200075,
+      "extension_counts": {
+        ".json": 36,
+        ".jsonl": 3,
+        ".md": 50,
+        ".py": 21,
+        ".pyc": 7,
+        ".yaml": 1,
+        "[no-extension]": 1
+      },
+      "references": [
+        "references/00-framework-kernel.md",
+        "references/01-adaptive-engineering.md",
+        "references/02-project-detection.md",
+        "references/03-lifecycle-gates.md",
+        "references/04-discovery-engine.md",
+        "references/05-prd-engine.md",
+        "references/06-spec-engine.md",
+        "references/07-execplan-engine.md",
+        "references/08-build-engine.md",
+        "references/09-verification-quality.md",
+        "references/10-testing-strategy.md",
+        "references/11-runtime-state.md",
+        "references/12-session-recovery.md",
+        "references/13-audit-evolution.md",
+        "references/14-operational-modes.md",
+        "references/15-risk-engine.md",
+        "references/16-security-engineering.md",
+        "references/17-data-migrations.md",
+        "references/18-codex-instruction-model.md",
+        "references/19-context-engineering.md",
+        "references/20-agent-orchestration.md",
+        "references/21-traceability.md",
+        "references/contracts.json",
+        "scripts/doctor.py"
+      ],
+      "signals": {
+        "headings": 8,
+        "code_fences": 1,
+        "absolute_terms": 28,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 3,
+        "tool_reference_terms": 0,
+        "loop_terms": 9
+      }
+    },
+    {
+      "skill_directory_name": "gauntlet-loop",
+      "installed_path": "/home/ricardo/.codex/skills/gauntlet-loop/SKILL.md",
+      "root_kind": "codex-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "gauntlet-loop",
+        "description": "Run an evidence-driven software quality loop: discover the project, define a concrete quality bar, decompose the work, build and run the real artifact, obtain fresh independent criticism, fix the largest meaningful gap, retest regressions, and repeat until a justified stop. Use when Codex is explicitly invoked with `$gauntlet-loop` or asked to 'use gauntlet', 'gauntlet this', 'melhore até ficar realmente bom', 'faça uma revisão pesada', 'prepare para produção', 'critique e melhore', 'continue iterando', or 'execute uma revisão completa' for new or existing software, bugs, features, refactors, frontend, backend, full-stack, UX/UI, APIs, databases, integrations, performance, security, reliability, or pre-production review. Keep the loop scoped to the requested outcome; do not turn a small, objective change into an unsolicited whole-project overhaul. For review- or diagnosis-only requests, run the inspection and criticism stages without modifying the project."
+      },
+      "name": "gauntlet-loop",
+      "description": "Run an evidence-driven software quality loop: discover the project, define a concrete quality bar, decompose the work, build and run the real artifact, obtain fresh independent criticism, fix the largest meaningful gap, retest regressions, and repeat until a justified stop. Use when Codex is explicitly invoked with `$gauntlet-loop` or asked to 'use gauntlet', 'gauntlet this', 'melhore até ficar realmente bom', 'faça uma revisão pesada', 'prepare para produção', 'critique e melhore', 'continue iterando', or 'execute uma revisão completa' for new or existing software, bugs, features, refactors, frontend, backend, full-stack, UX/UI, APIs, databases, integrations, performance, security, reliability, or pre-production review. Keep the loop scoped to the requested outcome; do not turn a small, objective change into an unsolicited whole-project overhaul. For review- or diagnosis-only requests, run the inspection and criticism stages without modifying the project.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/gauntlet-loop/agents/openai.yaml",
+        "bytes": 271,
+        "lines": 4,
+        "sha256": "fc108af332a80bc6ad5f33cf5ce17857cdf4880b95b01ec3b9f1275e2db97695",
+        "allow_implicit_invocation": null,
+        "display_name": "Gauntlet Loop",
+        "short_description": "Iterate software against independent quality bars",
+        "has_dependencies_section": false
+      },
+      "bytes": 9265,
+      "lines": 103,
+      "words": 1289,
+      "sha256": "00a5883400284363840e4814777e73d689bca5ca4b12317b3726769d0f64c661",
+      "mtime": "2026-08-17T02:24:04.021793+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "assets",
+        "references"
+      ],
+      "file_count_recursive": 7,
+      "total_bytes_recursive": 38491,
+      "extension_counts": {
+        ".md": 6,
+        ".yaml": 1
+      },
+      "references": [
+        "assets/progress-template.md](assets/progress-template.md",
+        "assets/state-template.md](assets/state-template.md",
+        "references/protocol.md](references/protocol.md",
+        "references/quality-bars.md](references/quality-bars.md",
+        "references/role-packets.md](references/role-packets.md"
+      ],
+      "signals": {
+        "headings": 10,
+        "code_fences": 0,
+        "absolute_terms": 40,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 1,
+        "tool_reference_terms": 0,
+        "loop_terms": 17
+      }
+    },
+    {
+      "skill_directory_name": "graphic-creation",
+      "installed_path": "/home/ricardo/.codex/skills/graphic-creation/SKILL.md",
+      "root_kind": "codex-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "graphic-creation",
+        "description": "Use for any graphic, art, image, drawing, design, carousel, social media creative, banner, poster, thumbnail, visual identity, illustration, icon, layout, mockup, or visual asset creation/editing task. Always use this skill before creating visual work, especially when the user asks for Instagram posts, reels visuals, carousels, image generation, brand graphics, or any graphical deliverable.",
+        "metadata": "",
+        "short-description": "Graphic design and image creation workflow"
+      },
+      "name": "graphic-creation",
+      "description": "Use for any graphic, art, image, drawing, design, carousel, social media creative, banner, poster, thumbnail, visual identity, illustration, icon, layout, mockup, or visual asset creation/editing task. Always use this skill before creating visual work, especially when the user asks for Instagram posts, reels visuals, carousels, image generation, brand graphics, or any graphical deliverable.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/graphic-creation/agents/openai.yaml",
+        "bytes": 303,
+        "lines": 8,
+        "sha256": "8a42fad632c922544144e6bc7434b074287db96bb0a76183eff2caa45fb79daf",
+        "allow_implicit_invocation": true,
+        "display_name": "Graphic Creation",
+        "short_description": "Design workflow for graphics, images, and layouts",
+        "has_dependencies_section": false
+      },
+      "bytes": 3337,
+      "lines": 97,
+      "words": 479,
+      "sha256": "3117f2965ee39a7d11602fc096461e60a6b4de78f91ebb23996e4a12dffdfa2b",
+      "mtime": "2026-05-03T23:17:30.230992+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents"
+      ],
+      "file_count_recursive": 2,
+      "total_bytes_recursive": 3640,
+      "extension_counts": {
+        ".md": 1,
+        ".yaml": 1
+      },
+      "references": [],
+      "signals": {
+        "headings": 5,
+        "code_fences": 0,
+        "absolute_terms": 2,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 1,
+        "loop_terms": 0
+      }
+    },
+    {
+      "skill_directory_name": "orchestrate",
+      "installed_path": "/home/ricardo/.codex/skills/orchestrate/SKILL.md",
+      "root_kind": "codex-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "orchestrate",
+        "description": "Orchestrate complex software engineering with multiple subagents. Use for large implementations, architecture, research, debugging, refactoring, code review, and verification that benefit from delegation, specialized workers, or parallel tasks; also use when the user asks to orchestrate, delegate, use subagents, divide work between agents, or execute in parallel. Do not use for small or tightly coupled changes that are faster and safer to complete directly."
+      },
+      "name": "orchestrate",
+      "description": "Orchestrate complex software engineering with multiple subagents. Use for large implementations, architecture, research, debugging, refactoring, code review, and verification that benefit from delegation, specialized workers, or parallel tasks; also use when the user asks to orchestrate, delegate, use subagents, divide work between agents, or execute in parallel. Do not use for small or tightly coupled changes that are faster and safer to complete directly.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/orchestrate/agents/openai.yaml",
+        "bytes": 253,
+        "lines": 7,
+        "sha256": "6f670ab36132506c3afd76a61e25943aefbcee0e4b5e66c2a899f714a4de76f3",
+        "allow_implicit_invocation": true,
+        "display_name": "Orchestrate",
+        "short_description": "Lead reliable multi-agent software delivery",
+        "has_dependencies_section": false
+      },
+      "bytes": 5263,
+      "lines": 54,
+      "words": 685,
+      "sha256": "6a037f044f676a4a9f32284329a3dae7fbf66d9fb49ec301634a279b8ccae6ae",
+      "mtime": "2026-08-21T22:36:16.477690+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "references"
+      ],
+      "file_count_recursive": 8,
+      "total_bytes_recursive": 33589,
+      "extension_counts": {
+        ".md": 7,
+        ".yaml": 1
+      },
+      "references": [
+        "references/agent-brief.md](references/agent-brief.md",
+        "references/delegation.md](references/delegation.md",
+        "references/orchestration-workflow.md](references/orchestration-workflow.md",
+        "references/recovery.md](references/recovery.md",
+        "references/task-graph.md](references/task-graph.md",
+        "references/verification.md](references/verification.md"
+      ],
+      "signals": {
+        "headings": 5,
+        "code_fences": 0,
+        "absolute_terms": 15,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 0,
+        "tool_reference_terms": 2,
+        "loop_terms": 7
+      }
+    },
+    {
+      "skill_directory_name": "vps-truth-source",
+      "installed_path": "/home/ricardo/.codex/skills/vps-truth-source/SKILL.md",
+      "root_kind": "codex-user-root",
+      "frontmatter": {
+        "present": true,
+        "name": "vps-truth-source",
+        "description": "Maintain Ricardo's VPS/source-of-truth knowledge base and GBrain memory. Use when working on infrastructure, Docker containers, ports, Caddy/reverse proxy routing, systemd services, local agents, MCP servers, GBrain, Hermes, Codex, OpenClaw, Qdrant, databases, Redis, deployment runbooks, incidents, or any change that should be remembered by future agents."
+      },
+      "name": "vps-truth-source",
+      "description": "Maintain Ricardo's VPS/source-of-truth knowledge base and GBrain memory. Use when working on infrastructure, Docker containers, ports, Caddy/reverse proxy routing, systemd services, local agents, MCP servers, GBrain, Hermes, Codex, OpenClaw, Qdrant, databases, Redis, deployment runbooks, incidents, or any change that should be remembered by future agents.",
+      "openai_metadata": {
+        "present": true,
+        "path": "/home/ricardo/.codex/skills/vps-truth-source/agents/openai.yaml",
+        "bytes": 225,
+        "lines": 4,
+        "sha256": "d17881c1899f5ff22b219c0e8d702c75e612e939674590f7144d1eae75fb584a",
+        "allow_implicit_invocation": null,
+        "display_name": "VPS Truth Source",
+        "short_description": "Maintain VPS facts in GBrain",
+        "has_dependencies_section": false
+      },
+      "bytes": 3047,
+      "lines": 71,
+      "words": 366,
+      "sha256": "ab8a73ee956658a242ecf11dd3e8304e9c313b969cb9a18fe43e6b73429bd71d",
+      "mtime": "2026-06-11T02:25:03.762627+00:00",
+      "mode": "0o664",
+      "child_directories": [
+        "agents",
+        "references",
+        "scripts"
+      ],
+      "file_count_recursive": 4,
+      "total_bytes_recursive": 4826,
+      "extension_counts": {
+        ".md": 2,
+        ".sh": 1,
+        ".yaml": 1
+      },
+      "references": [
+        "references/source-layout.md",
+        "scripts/sync-vps-truth.sh"
+      ],
+      "signals": {
+        "headings": 6,
+        "code_fences": 1,
+        "absolute_terms": 5,
+        "when_to_activate_terms": 0,
+        "runtime_specific_terms": 11,
+        "tool_reference_terms": 0,
+        "loop_terms": 0
+      }
+    }
+  ],
+  "duplicate_groups": {
+    "identical_content": [
+      [
+        "/home/ricardo/.codex/skills/engineering-framework/SKILL.md",
+        "/home/ricardo/.agents/skills/engineering-framework/SKILL.md"
+      ]
+    ],
+    "same_declared_name": [
+      [
+        "/home/ricardo/.codex/skills/engineering-framework/SKILL.md",
+        "/home/ricardo/.agents/skills/engineering-framework/SKILL.md"
+      ]
+    ]
+  },
+  "comparison_roots": [
+    {
+      "path": "/home/ricardo/.claude/.agents/skills",
+      "kind": "comparison-only",
+      "exists": true,
+      "direct_skill_directories": [
+        "agent-introspection-debugging",
+        "agent-sort",
+        "api-design",
+        "article-writing",
+        "backend-patterns",
+        "brand-voice",
+        "bun-runtime",
+        "claude-api",
+        "coding-standards",
+        "content-engine",
+        "crosspost",
+        "deep-research",
+        "dmux-workflows",
+        "documentation-lookup",
+        "e2e-testing",
+        "eval-harness",
+        "everything-claude-code",
+        "exa-search",
+        "fal-ai-media",
+        "frontend-design",
+        "frontend-patterns",
+        "frontend-slides",
+        "investor-materials",
+        "investor-outreach",
+        "market-research",
+        "mcp-server-patterns",
+        "nextjs-turbopack",
+        "product-capability",
+        "security-review",
+        "strategic-compact",
+        "tdd-workflow",
+        "verification-loop",
+        "video-editing",
+        "x-api"
+      ],
+      "file_count_recursive": 64,
+      "total_bytes_recursive": 232960
+    },
+    {
+      "path": "/home/ricardo/.claude/skills",
+      "kind": "comparison-only",
+      "exists": true,
+      "direct_skill_directories": [
+        "agent-harness-construction",
+        "agent-introspection-debugging",
+        "agent-sort",
+        "agentic-engineering",
+        "ai-first-engineering",
+        "ai-regression-testing",
+        "android-clean-architecture",
+        "api-connector-builder",
+        "api-design",
+        "article-writing",
+        "automation-audit-ops",
+        "autonomous-loops",
+        "backend-patterns",
+        "blueprint",
+        "brand-voice",
+        "carrier-relationship-management",
+        "claude-api",
+        "claude-devfleet",
+        "clickhouse-io",
+        "code-tour",
+        "codebase-onboarding",
+        "coding-standards",
+        "compose-multiplatform-patterns",
+        "configure-ecc",
+        "connections-optimizer",
+        "content-engine",
+        "content-hash-cache-pattern",
+        "continuous-agent-loop",
+        "continuous-learning",
+        "continuous-learning-v2",
+        "cost-aware-llm-pipeline",
+        "council",
+        "cpp-coding-standards",
+        "cpp-testing",
+        "crosspost",
+        "csharp-testing",
+        "customer-billing-ops",
+        "customs-trade-compliance",
+        "dart-flutter-patterns",
+        "dashboard-builder",
+        "data-scraper-agent",
+        "database-migrations",
+        "deep-research",
+        "defi-amm-security",
+        "deployment-patterns",
+        "django-patterns",
+        "django-security",
+        "django-tdd",
+        "django-verification",
+        "dmux-workflows",
+        "docker-patterns",
+        "documentation-lookup",
+        "dotnet-patterns",
+        "e2e-testing",
+        "ecc-tools-cost-audit",
+        "email-ops",
+        "energy-procurement",
+        "enterprise-agent-ops",
+        "eval-harness",
+        "evm-token-decimals",
+        "exa-search",
+        "fal-ai-media",
+        "finance-billing-ops",
+        "foundation-models-on-device",
+        "frontend-design",
+        "frontend-patterns",
+        "frontend-slides",
+        "github-ops",
+        "golang-patterns",
+        "golang-testing",
+        "google-workspace-ops",
+        "healthcare-phi-compliance",
+        "hipaa-compliance",
+        "hookify-rules",
+        "inventory-demand-planning",
+        "investor-materials",
+        "investor-outreach",
+        "iterative-retrieval",
+        "java-coding-standards",
+        "jira-integration",
+        "jpa-patterns",
+        "knowledge-ops",
+        "kotlin-coroutines-flows",
+        "kotlin-exposed-patterns",
+        "kotlin-ktor-patterns",
+        "kotlin-patterns",
+        "kotlin-testing",
+        "laravel-patterns",
+        "laravel-plugin-discovery",
+        "laravel-security",
+        "laravel-tdd",
+        "laravel-verification",
+        "lead-intelligence",
+        "liquid-glass-design",
+        "llm-trading-agent-security",
+        "logistics-exception-management",
+        "manim-video",
+        "market-research",
+        "mcp-server-patterns",
+        "messages-ops",
+        "nanoclaw-repl",
+        "nestjs-patterns",
+        "nodejs-keccak256",
+        "nutrient-document-processing",
+        "perl-patterns",
+        "perl-security",
+        "perl-testing",
+        "plankton-code-quality",
+        "postgres-patterns",
+        "product-capability",
+        "production-scheduling",
+        "project-flow-ops",
+        "prompt-optimizer",
+        "python-patterns",
+        "python-testing",
+        "quality-nonconformance",
+        "ralphinho-rfc-pipeline",
+        "regex-vs-llm-structured-text",
+        "remotion-video-creation",
+        "research-ops",
+        "returns-reverse-logistics",
+        "rust-patterns",
+        "rust-testing",
+        "search-first",
+        "security-bounty-hunter",
+        "security-review",
+        "security-scan",
+        "seo",
+        "skill-stocktake",
+        "social-graph-ranker",
+        "springboot-patterns",
+        "springboot-security",
+        "springboot-tdd",
+        "springboot-verification",
+        "strategic-compact",
+        "swift-actor-persistence",
+        "swift-concurrency-6-2",
+        "swift-protocol-di-testing",
+        "swiftui-patterns",
+        "tdd-workflow",
+        "team-builder",
+        "terminal-ops",
+        "token-budget-advisor",
+        "ui-demo",
+        "unified-notifications-ops",
+        "verification-loop",
+        "video-editing",
+        "videodb",
+        "visa-doc-translate",
+        "workspace-surface-audit",
+        "x-api"
+      ],
+      "file_count_recursive": 229,
+      "total_bytes_recursive": 1728668
+    }
+  ],
+  "known_local_source_repositories": [
+    {
+      "path": "/home/ricardo/everything-claude-code-codex-install",
+      "status": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "## main...origin/main\n M .opencode/opencode.json\n M yarn.lock"
+      },
+      "root": "/home/ricardo/everything-claude-code-codex-install",
+      "remotes": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "origin\thttps://github.com/ricardoakinaga-dev/everything-claude-code.git (fetch)\norigin\thttps://github.com/ricardoakinaga-dev/everything-claude-code.git (push)"
+      },
+      "head": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f\n2026-04-19T14:02:52-07:00\nAffaan Mustafa\nMerge pull request #1501 from affaan-m/feat/ecc2-board-observability-integration"
+      },
+      "first_commit": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f\n2026-04-19T14:02:52-07:00\nAffaan Mustafa\nMerge pull request #1501 from affaan-m/feat/ecc2-board-observability-integration"
+      }
+    },
+    {
+      "path": "/home/ricardo/cvg-master-rag-v2",
+      "status": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "## main...origin/main\n M docs/20_master_execution_log.md\n M docs/99_runtime_state.md\n M frontend/package-lock.json\n M src/.env.example\n M src/core/config.py\n M src/requirements.txt\n M src/scripts/reindex_corpus.py\n M src/services/vector_service.py\n?? src/scripts/index_pdf_folder_to_qdrant.py"
+      },
+      "root": "/home/ricardo/cvg-master-rag-v2",
+      "remotes": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "origin\thttps://github.com/ricardoakinaga-dev/cvg-master-rag-v2.git (fetch)\norigin\thttps://github.com/ricardoakinaga-dev/cvg-master-rag-v2.git (push)"
+      },
+      "head": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "b78221793372552761c13febe36208172cf4586e\n2026-06-03T22:26:32+00:00\nCodex\nfeat: improve document indexing visibility"
+      },
+      "first_commit": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "b78221793372552761c13febe36208172cf4586e\n2026-06-03T22:26:32+00:00\nCodex\nfeat: improve document indexing visibility"
+      }
+    },
+    {
+      "path": "/home/ricardo/deepseek-harness",
+      "status": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "## master...origin/master"
+      },
+      "root": "/home/ricardo/deepseek-harness",
+      "remotes": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "origin\thttps://github.com/deepseek-ai/deepseek-harness.git (fetch)\norigin\thttps://github.com/deepseek-ai/deepseek-harness.git (push)"
+      },
+      "head": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "99f6f02fecdb7dff40c3fbc9470f5907c29f74ca\n2026-08-17T19:03:17+08:00\nimccyu\nMerge pull request #2620 from deepseek-harness/release/dsh-0.1.0-rc.7"
+      },
+      "first_commit": {
+        "status": "VERIFIED",
+        "exit_status": 0,
+        "stdout": "99f6f02fecdb7dff40c3fbc9470f5907c29f74ca\n2026-08-17T19:03:17+08:00\nimccyu\nMerge pull request #2620 from deepseek-harness/release/dsh-0.1.0-rc.7"
+      }
+    }
+  ],
+  "limitations": [
+    "Filesystem inventory cannot prove which Skill was selected for a particular prompt.",
+    "Config values are intentionally omitted; section/key presence is not runtime execution evidence.",
+    "GitHub provenance is collected separately because many installed directories are not Git repositories."
+  ]
+}

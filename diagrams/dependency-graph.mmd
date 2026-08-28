@@ -1,0 +1,39 @@
+flowchart LR
+  control_director["control.director"]
+  control_orchestration["control.orchestration"]
+  control_context["control.context"]
+  quality_tdd["quality.tdd"]
+  quality_verification["quality.verification"]
+  quality_assurance["quality.assurance"]
+  quality_security["quality.security"]
+  quality_e2e["quality.e2e"]
+  engineering_api["engineering.api"]
+  engineering_backend["engineering.backend"]
+  engineering_frontend["engineering.frontend"]
+  research_providers["research.providers"]
+  research_synthesis["research.synthesis"]
+  creative_content["creative.content"]
+  creative_media["creative.media"]
+  integrations["integrations"]
+  operations["operations"]
+  control_director -->|hands execution graph to| control_orchestration
+  control_director -->|sets acceptance/verification target| quality_verification
+  control_orchestration -->|delegates when parallel/large| engineering_api
+  control_orchestration -->|requests independent review| quality_assurance
+  quality_tdd -->|produces tests/evidence consumed by| quality_verification
+  quality_verification -->|verification report consumed by| quality_assurance
+  quality_security -->|security gates are verified| quality_verification
+  quality_e2e -->|E2E evidence feeds| quality_verification
+  engineering_api -->|HTTP contract informs implementation| engineering_backend
+  research_providers -->|sources feed synthesis| research_synthesis
+  creative_content -->|content may be distributed through| integrations
+  creative_media -->|provider boundary| integrations
+  creative_content -.->|references absent capability| missing_brand_voice
+  creative_media -.->|references absent capability| missing_videodb
+  creative_media -.->|references absent capability| missing_liquid_glass_design
+  control_context -.->|references absent capability| missing_continuous_learning
+  integrations -.->|x-api references absent capability| missing_connections_optimizer
+  native_multi_agent -->|native capability overlaps policy| control_orchestration
+  native_web -->|native tool overlaps provider routing| research_providers
+  native_image_generation -->|native capability overlaps media guidance| creative_media
+  native_context_management -->|native capability overlaps compaction guidance| control_context

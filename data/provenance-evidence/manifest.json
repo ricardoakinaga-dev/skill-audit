@@ -1,0 +1,1473 @@
+{
+  "schema_version": "1.0",
+  "observed_at": "2026-08-28T04:13:12.381635+00:00",
+  "runtime": "python urllib read-only",
+  "api": {
+    "ricardo-ecc": {
+      "url": "https://api.github.com/repos/ricardoakinaga-dev/everything-claude-code",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/ricardo-ecc.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "ecc-upstream": {
+      "url": "https://api.github.com/repos/affaan-m/ECC",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/ecc-upstream.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "engineering-framework": {
+      "url": "https://api.github.com/repos/ricardoakinaga-dev/engineering-framework",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/engineering-framework.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "orchestrate": {
+      "url": "https://api.github.com/repos/ricardoakinaga-dev/orchestrate",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/orchestrate.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "gauntlet-loop": {
+      "url": "https://api.github.com/repos/ricardoakinaga-dev/gauntlet-loop",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/gauntlet-loop.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "skills": {
+      "url": "https://api.github.com/repos/ricardoakinaga-dev/skills",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/skills.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "andrej-karpathy-skills": {
+      "url": "https://api.github.com/repos/ricardoakinaga-dev/andrej-karpathy-skills",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/andrej-karpathy-skills.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "antigravity-awesome-skills": {
+      "url": "https://api.github.com/repos/ricardoakinaga-dev/antigravity-awesome-skills",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/antigravity-awesome-skills.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "ecc_compare": {
+      "url": "https://api.github.com/repos/ricardoakinaga-dev/everything-claude-code/compare/affaan-m:main...main",
+      "http_status": 403,
+      "path": "data/provenance-evidence/api/ecc-compare.json",
+      "sha256": "1423eff631d236cc3691a8d28f38ba69723422bcb462f1672db273beeee9a674",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  },
+  "skills": [
+    {
+      "skill": "api-design",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/api-design/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "d2b090c4319e030fddb576950400724ff12ccb285083a540b6afb62431185d25",
+          "bytes": 13110,
+          "lines": 523
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/api-design/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/api_design__ricardo_fork_current.md",
+          "sha256": "7a0ca9c3cec89b2e86cca698c9b947fe136345b5117001b85c4a665515381c94",
+          "bytes": 13098,
+          "lines": 522,
+          "words": 1612,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/api-design/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/api_design__upstream_current.md",
+          "sha256": "bfae53167acc91caff0ff9ab73a80ee3fd92caccdfa445c88302c3bf95255156",
+          "bytes": 13227,
+          "lines": 524,
+          "words": 1629,
+          "diff_changed_lines_vs_installed": 5,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/api-design/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "d2b090c4319e030fddb576950400724ff12ccb285083a540b6afb62431185d25",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "article-writing",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/article-writing/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "068e9aa2bc7e7e63b396a5df7c50b8b68fa338d3ad1f66012757cde6b41fb7bd",
+          "bytes": 2914,
+          "lines": 79
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/article-writing/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/article_writing__ricardo_fork_current.md",
+          "sha256": "fc1d006cfa9bb7ba2f2e4ab179a35fcc3130cc0160b3e2998a7ab9aaf0c6ca0d",
+          "bytes": 2902,
+          "lines": 78,
+          "words": 446,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/article-writing/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/article_writing__upstream_current.md",
+          "sha256": "4aa61709450a2148ef4036896d870da748e93ad68528bb7679b74f3597ffb021",
+          "bytes": 2926,
+          "lines": 80,
+          "words": 449,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/article-writing/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "068e9aa2bc7e7e63b396a5df7c50b8b68fa338d3ad1f66012757cde6b41fb7bd",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "backend-patterns",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/backend-patterns/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "952e95fd7e8d0b17f13835dde8067d7dd2abd019e6e17821d5ebf913113c589e",
+          "bytes": 13837,
+          "lines": 598
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/backend-patterns/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/backend_patterns__ricardo_fork_current.md",
+          "sha256": "f1bc0f30e6566600b5afd97f08408c4addb31e8c8ea1cd9474795ef5ada76aed",
+          "bytes": 13825,
+          "lines": 597,
+          "words": 1652,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/backend-patterns/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/backend_patterns__upstream_current.md",
+          "sha256": "9b983d0297a983110fdfda8dce55d19b750ca3e53ef155d75a3eff740d3874b8",
+          "bytes": 13349,
+          "lines": 562,
+          "words": 1613,
+          "diff_changed_lines_vs_installed": 60,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/backend-patterns/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "952e95fd7e8d0b17f13835dde8067d7dd2abd019e6e17821d5ebf913113c589e",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "bun-runtime",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/bun-runtime/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "2929d1f227962d86bfb2f0e45efd81590cfc90aeaad5b449f4630207e4e07204",
+          "bytes": 2596,
+          "lines": 84
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/bun-runtime/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/bun_runtime__ricardo_fork_current.md",
+          "sha256": "7b66f97f5057a28347af21cd6afadb9afb54c38a663e4c059bb8d63c89b2f035",
+          "bytes": 2584,
+          "lines": 83,
+          "words": 384,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/bun-runtime/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/bun_runtime__upstream_current.md",
+          "sha256": "8015a977827ddd8536e89c4693a575b8deb5b04073b8a483c320c5419abc35da",
+          "bytes": 2608,
+          "lines": 85,
+          "words": 387,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/bun-runtime/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "2929d1f227962d86bfb2f0e45efd81590cfc90aeaad5b449f4630207e4e07204",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "claude-api",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/claude-api/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "5092a3ce7e6bceb8f3ef2f0d12d292509183651c0f1b66fb56f514dba35a7525",
+          "bytes": 8493,
+          "lines": 337
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/claude-api/SKILL.md",
+          "http_status": 404,
+          "path": "data/provenance-evidence/raw/claude_api__ricardo_fork_current.error",
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+          "error": "HTTP Error 404: Not Found",
+          "status": "UNKNOWN_OR_NOT_FOUND"
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/claude-api/SKILL.md",
+          "http_status": 404,
+          "path": "data/provenance-evidence/raw/claude_api__upstream_current.error",
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+          "error": "HTTP Error 404: Not Found",
+          "status": "UNKNOWN_OR_NOT_FOUND"
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/claude-api/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "5092a3ce7e6bceb8f3ef2f0d12d292509183651c0f1b66fb56f514dba35a7525",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "coding-standards",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/coding-standards/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "9407b2ba396656a09026fac8cf4caa73de789bf303fcc2cd20f83a0c3c087812",
+          "bytes": 12697,
+          "lines": 549
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/coding-standards/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/coding_standards__ricardo_fork_current.md",
+          "sha256": "89e1d5f295d36683db87951692552cbde686a32eebd83a4a79c0cf478c60d1ff",
+          "bytes": 12685,
+          "lines": 548,
+          "words": 1696,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/coding-standards/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/coding_standards__upstream_current.md",
+          "sha256": "e80544c3d1eac5b14f22022146bd91a6b0ecc30e099cf5181894853aeb81dee1",
+          "bytes": 12866,
+          "lines": 551,
+          "words": 1721,
+          "diff_changed_lines_vs_installed": 10,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/coding-standards/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "9407b2ba396656a09026fac8cf4caa73de789bf303fcc2cd20f83a0c3c087812",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "content-engine",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/content-engine/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "a64c6df93125b77c7199df086e4aedeecae0ea578d30e8c2ac73f9957688b52c",
+          "bytes": 4358,
+          "lines": 131
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/content-engine/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/content_engine__ricardo_fork_current.md",
+          "sha256": "7a54347077af380152c62e40b2c0e7549c388acd9cfc9704d13e44506f51b8fb",
+          "bytes": 4346,
+          "lines": 130,
+          "words": 693,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/content-engine/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/content_engine__upstream_current.md",
+          "sha256": "a1ccc0ecfe30ae53db26a73159a80ecad8c63a6a96c461a297789d889bf9ad2c",
+          "bytes": 4370,
+          "lines": 132,
+          "words": 696,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/content-engine/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "a64c6df93125b77c7199df086e4aedeecae0ea578d30e8c2ac73f9957688b52c",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "crosspost",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/crosspost/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "4c130ad682003589622dccae004f6180a472648179919ec23677aef1b743b5a4",
+          "bytes": 3435,
+          "lines": 111
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/crosspost/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/crosspost__ricardo_fork_current.md",
+          "sha256": "ef25ac009f3486e4f4ffd741c68b56a895cbd0b43960e975975345787cf2159f",
+          "bytes": 3423,
+          "lines": 110,
+          "words": 568,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/crosspost/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/crosspost__upstream_current.md",
+          "sha256": "e5366ab70222c8f36903e8a0c0e39731e2973917f7a14b962047513fa894547a",
+          "bytes": 3447,
+          "lines": 112,
+          "words": 571,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/crosspost/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "4c130ad682003589622dccae004f6180a472648179919ec23677aef1b743b5a4",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "deep-research",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/deep-research/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "2d631427fc9aba27a318735f930bdb49f5c6ce416506340025eac01648f1df09",
+          "bytes": 4582,
+          "lines": 155
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/deep-research/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/deep_research__ricardo_fork_current.md",
+          "sha256": "5692b149b1b82748880dacde47f5ebe9e72d4d14fc50930063b4716b00944e03",
+          "bytes": 4570,
+          "lines": 154,
+          "words": 667,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/deep-research/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/deep_research__upstream_current.md",
+          "sha256": "f85e06874ffd0fcfea6051b4292f45fc2b7e4cd47586659817ddbafd6bea3ede",
+          "bytes": 4798,
+          "lines": 160,
+          "words": 701,
+          "diff_changed_lines_vs_installed": 7,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/deep-research/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "2d631427fc9aba27a318735f930bdb49f5c6ce416506340025eac01648f1df09",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "dmux-workflows",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/dmux-workflows/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "06343029c1ae3b08f585a3d7826e782066e0ad3d1e0173cc98c969a380137e90",
+          "bytes": 4718,
+          "lines": 144
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/dmux-workflows/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/dmux_workflows__ricardo_fork_current.md",
+          "sha256": "09d10da399fb1888bdf8f302db71894d43a37fe135d7846b17614703b1de5eec",
+          "bytes": 4706,
+          "lines": 143,
+          "words": 724,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/dmux-workflows/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/dmux_workflows__upstream_current.md",
+          "sha256": "6e4028d61a556d58fa2cdc6162d6837c082974a7161b2d703967bec472308c56",
+          "bytes": 6336,
+          "lines": 192,
+          "words": 923,
+          "diff_changed_lines_vs_installed": 58,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/dmux-workflows/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "06343029c1ae3b08f585a3d7826e782066e0ad3d1e0173cc98c969a380137e90",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "documentation-lookup",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/documentation-lookup/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "89cc655f72a5e3a947e88b7bae419c068f9ea34101b3fc9e7129184432b507cd",
+          "bytes": 4900,
+          "lines": 90
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/documentation-lookup/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/documentation_lookup__ricardo_fork_current.md",
+          "sha256": "142fbfdffbcb6eb80c47afa5705a2a8130387bab2500bb0930f557de08640b9a",
+          "bytes": 4888,
+          "lines": 89,
+          "words": 716,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/documentation-lookup/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/documentation_lookup__upstream_current.md",
+          "sha256": "81ad2b5b4acbe02259f4b6cbfd9111d81d5cfe51025051b6048959c45f6516c1",
+          "bytes": 4912,
+          "lines": 91,
+          "words": 719,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/documentation-lookup/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "89cc655f72a5e3a947e88b7bae419c068f9ea34101b3fc9e7129184432b507cd",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "e2e-testing",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/e2e-testing/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "f84ae93c159bf6ecef5a60c9735dc82d96bc5f977ef52eb71678b66722acf684",
+          "bytes": 8065,
+          "lines": 326
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/e2e-testing/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/e2e_testing__ricardo_fork_current.md",
+          "sha256": "7e8fe72760f9274656f2b3d5a501b9535b4fe3acd8d83a79cd15f207c21bd937",
+          "bytes": 8053,
+          "lines": 325,
+          "words": 815,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/e2e-testing/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/e2e_testing__upstream_current.md",
+          "sha256": "b0e00e7e17cb259101139900816c5528aed18dd10bcf5f9cb42cfc35baf8a755",
+          "bytes": 8170,
+          "lines": 327,
+          "words": 833,
+          "diff_changed_lines_vs_installed": 5,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/e2e-testing/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "f84ae93c159bf6ecef5a60c9735dc82d96bc5f977ef52eb71678b66722acf684",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "elevenlabs-api",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/elevenlabs-api/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "378aa447612e8c499820698033c63f81c8998280017889b3f758e72566645467",
+          "bytes": 2861,
+          "lines": 96
+        }
+      ],
+      "remote": {}
+    },
+    {
+      "skill": "engineering-framework",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/engineering-framework/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "07bd0b05f21561bd8380eecc54a89a96cfcd472b77b6f76b44dfbb149eaff784",
+          "bytes": 11413,
+          "lines": 109
+        },
+        {
+          "path": "/home/ricardo/.codex/skills/engineering-framework/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "07bd0b05f21561bd8380eecc54a89a96cfcd472b77b6f76b44dfbb149eaff784",
+          "bytes": 11413,
+          "lines": 109
+        }
+      ],
+      "remote": {
+        "custom_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/engineering-framework/main/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/engineering_framework__custom_current.md",
+          "sha256": "07bd0b05f21561bd8380eecc54a89a96cfcd472b77b6f76b44dfbb149eaff784",
+          "bytes": 11413,
+          "lines": 109,
+          "words": 1519,
+          "diff_changed_lines_vs_installed": 0,
+          "hash_equal_to_installed": true
+        }
+      }
+    },
+    {
+      "skill": "eval-harness",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/eval-harness/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "0bc29828b0b20c57f1d0904fab2f046155aae9e6d9cf1d7587dd8776a8747f3d",
+          "bytes": 5515,
+          "lines": 236
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/eval-harness/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/eval_harness__ricardo_fork_current.md",
+          "sha256": "ff7bd8d0d07637581a795c1241cd6246ddf12f96a76ec951e9514b733e6794cf",
+          "bytes": 5511,
+          "lines": 235,
+          "words": 793,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/eval-harness/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/eval_harness__upstream_current.md",
+          "sha256": "9d3afbeca1479975c2575daa7467ca3666e7627fcebe02ea050f2db93917c4fd",
+          "bytes": 6592,
+          "lines": 271,
+          "words": 943,
+          "diff_changed_lines_vs_installed": 39,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/eval-harness/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "0bc29828b0b20c57f1d0904fab2f046155aae9e6d9cf1d7587dd8776a8747f3d",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "everything-claude-code-conventions",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/everything-claude-code/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "f3d3984ea3d05a632379408dfe91974ab0c7d890e0a86115650b48b47274cbfc",
+          "bytes": 11348,
+          "lines": 442
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/everything-claude-code/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/everything_claude_code_conventions__ricardo_fork_current.md",
+          "sha256": "de9cfb1457802667bf8e1f206ab62de7f465b1cc6fc0b7fc2fa842dc98914da3",
+          "bytes": 11336,
+          "lines": 442,
+          "words": 1452,
+          "diff_changed_lines_vs_installed": 2,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/everything-claude-code/SKILL.md",
+          "http_status": 404,
+          "path": "data/provenance-evidence/raw/everything_claude_code_conventions__upstream_current.error",
+          "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+          "error": "HTTP Error 404: Not Found",
+          "status": "UNKNOWN_OR_NOT_FOUND"
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/everything-claude-code/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "f3d3984ea3d05a632379408dfe91974ab0c7d890e0a86115650b48b47274cbfc",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "exa-search",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/exa-search/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "284d5c438457c4aeb1636e2b79cfa73c03c0365f4f698214a0a222991f893523",
+          "bytes": 4815,
+          "lines": 170
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/exa-search/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/exa_search__ricardo_fork_current.md",
+          "sha256": "6802dcc7442da5f8e53a7a9b91f2e093317441a5a7bd4ad907b3a01e33af269e",
+          "bytes": 4803,
+          "lines": 169,
+          "words": 665,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/exa-search/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/exa_search__upstream_current.md",
+          "sha256": "cfab0ee1af18b56cd2e2726febb023ab77205bf5c082cce5331aadff6e02e7f5",
+          "bytes": 3620,
+          "lines": 108,
+          "words": 521,
+          "diff_changed_lines_vs_installed": 100,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/exa-search/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "284d5c438457c4aeb1636e2b79cfa73c03c0365f4f698214a0a222991f893523",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "fal-ai-media",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/fal-ai-media/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "86f110798171367784c0b83e45d8f4202fcc3d590e980c6ec7e82d0212fa7aff",
+          "bytes": 6856,
+          "lines": 277
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/fal-ai-media/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/fal_ai_media__ricardo_fork_current.md",
+          "sha256": "2420f083fdf4eec3bb97b9b5db8b68e667640b51eca051c7d537596e6be2049c",
+          "bytes": 6844,
+          "lines": 276,
+          "words": 912,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/fal-ai-media/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/fal_ai_media__upstream_current.md",
+          "sha256": "84df7b48ef1dd67a6dff5bb7e00059ee12e7f3b6b02c25e143ecd7c984342143",
+          "bytes": 7158,
+          "lines": 289,
+          "words": 956,
+          "diff_changed_lines_vs_installed": 54,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/fal-ai-media/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "86f110798171367784c0b83e45d8f4202fcc3d590e980c6ec7e82d0212fa7aff",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "frontend-patterns",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/frontend-patterns/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "dd04a1c02503036ee7f4d649c9b7b75d2e6954a94d6f464faedfa992701d1978",
+          "bytes": 14773,
+          "lines": 642
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/frontend-patterns/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/frontend_patterns__ricardo_fork_current.md",
+          "sha256": "8e7d5c8c5ed9d24bfcc0b2587738ab9015932472ad4a2cbc9cd3d5862fc6eaa7",
+          "bytes": 15399,
+          "lines": 647,
+          "words": 1683,
+          "diff_changed_lines_vs_installed": 7,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/frontend-patterns/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/frontend_patterns__upstream_current.md",
+          "sha256": "a5b971eb9e74cd763c7e3308bfd888e0d9cf69f8b88477659889d77182479740",
+          "bytes": 15432,
+          "lines": 657,
+          "words": 1692,
+          "diff_changed_lines_vs_installed": 33,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/frontend-patterns/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "dd04a1c02503036ee7f4d649c9b7b75d2e6954a94d6f464faedfa992701d1978",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "frontend-slides",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/frontend-slides/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "da378954096f51844ab9214d6ae30f317d7f5373af41fbc7e989d20518adb9b8",
+          "bytes": 6558,
+          "lines": 184
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/frontend-slides/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/frontend_slides__ricardo_fork_current.md",
+          "sha256": "9f4476426e60105f4e3241b4a66705934b1a618b52c6009560e5034d731f4578",
+          "bytes": 6546,
+          "lines": 183,
+          "words": 984,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/frontend-slides/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/frontend_slides__upstream_current.md",
+          "sha256": "9d58ad7d4555a9d6ea1944a5084fd0428ee44276ac13ee8df02c1c4e63925291",
+          "bytes": 6559,
+          "lines": 185,
+          "words": 989,
+          "diff_changed_lines_vs_installed": 5,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/frontend-slides/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "da378954096f51844ab9214d6ae30f317d7f5373af41fbc7e989d20518adb9b8",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "gauntlet-loop",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/gauntlet-loop/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "00a5883400284363840e4814777e73d689bca5ca4b12317b3726769d0f64c661",
+          "bytes": 9265,
+          "lines": 103
+        }
+      ],
+      "remote": {
+        "custom_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/gauntlet-loop/main/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/gauntlet_loop__custom_current.md",
+          "sha256": "00a5883400284363840e4814777e73d689bca5ca4b12317b3726769d0f64c661",
+          "bytes": 9265,
+          "lines": 103,
+          "words": 1289,
+          "diff_changed_lines_vs_installed": 0,
+          "hash_equal_to_installed": true
+        }
+      }
+    },
+    {
+      "skill": "graphic-creation",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/graphic-creation/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "3117f2965ee39a7d11602fc096461e60a6b4de78f91ebb23996e4a12dffdfa2b",
+          "bytes": 3337,
+          "lines": 97
+        }
+      ],
+      "remote": {}
+    },
+    {
+      "skill": "imagegen",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/.system/imagegen/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
+          "bytes": 19201,
+          "lines": 315
+        }
+      ],
+      "remote": {}
+    },
+    {
+      "skill": "investor-materials",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/investor-materials/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "0541ac8ede8d39c59a646834481d0de86312e598331b86dc7027ece0def3c193",
+          "bytes": 2723,
+          "lines": 96
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/investor-materials/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/investor_materials__ricardo_fork_current.md",
+          "sha256": "6e199d1e34ef9adfaed023fdb8f81635bf07fc92c2f1b4afd6efec1d2454862e",
+          "bytes": 2711,
+          "lines": 95,
+          "words": 427,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/investor-materials/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/investor_materials__upstream_current.md",
+          "sha256": "e2c8d64412e2af9a2def3144b3d1e32f0fd69c724f2d17615fcf5a9bfa5f01cc",
+          "bytes": 2735,
+          "lines": 97,
+          "words": 430,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/investor-materials/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "0541ac8ede8d39c59a646834481d0de86312e598331b86dc7027ece0def3c193",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "investor-outreach",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/investor-outreach/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "ab71ee37a1ff5f9b7f27908d33fc47f03e7897e6c87be3f8d7c0e4a8d73fefdd",
+          "bytes": 2643,
+          "lines": 91
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/investor-outreach/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/investor_outreach__ricardo_fork_current.md",
+          "sha256": "ffc43db2a6d878b4d407c277eaf7e0f154a420d14a30929e55bf36f707182a75",
+          "bytes": 2631,
+          "lines": 90,
+          "words": 439,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/investor-outreach/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/investor_outreach__upstream_current.md",
+          "sha256": "e5d4918dcbc62eb25d42829b56683ae6befe3a623f7ce6ed66bef37ce1a57c65",
+          "bytes": 2655,
+          "lines": 92,
+          "words": 442,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/investor-outreach/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "ab71ee37a1ff5f9b7f27908d33fc47f03e7897e6c87be3f8d7c0e4a8d73fefdd",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "market-research",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/market-research/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "7ef3fa13d6272fd295eeb2aca9f6a2f09f6a8270cf33b0675fc5a0018cf6e406",
+          "bytes": 2226,
+          "lines": 75
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/market-research/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/market_research__ricardo_fork_current.md",
+          "sha256": "a2683b5984cc6ad2e023610d72ad5896ac3741d0b455f4e8a1fcb21746a8759f",
+          "bytes": 2214,
+          "lines": 74,
+          "words": 328,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/market-research/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/market_research__upstream_current.md",
+          "sha256": "b50a353512a01190e48e0792a6f1fdaf2983cfcb38c7966db751a8c6a98dad55",
+          "bytes": 2238,
+          "lines": 76,
+          "words": 331,
+          "diff_changed_lines_vs_installed": 3,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/market-research/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "7ef3fa13d6272fd295eeb2aca9f6a2f09f6a8270cf33b0675fc5a0018cf6e406",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "nextjs-turbopack",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/nextjs-turbopack/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "f65da15aabeb9dca7ae08525739e72ab16e79a78ff4004f7cab6ad2de1c2a79b",
+          "bytes": 2162,
+          "lines": 44
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/nextjs-turbopack/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/nextjs_turbopack__ricardo_fork_current.md",
+          "sha256": "e35a6a04301792f4cb290cb5f21bc6d64fe9272790d1822431dbfb1747ae9d04",
+          "bytes": 2150,
+          "lines": 43,
+          "words": 328,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/nextjs-turbopack/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/nextjs_turbopack__upstream_current.md",
+          "sha256": "44b68f7c74b237742bee4f39660f8a9160f755004cab0658594fdf494a42e681",
+          "bytes": 2892,
+          "lines": 58,
+          "words": 430,
+          "diff_changed_lines_vs_installed": 16,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/nextjs-turbopack/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "f65da15aabeb9dca7ae08525739e72ab16e79a78ff4004f7cab6ad2de1c2a79b",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "openai-docs",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/.system/openai-docs/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "7cb8fa1b2a0c635b5c61ffe1da7b8594a7ea0fce5b71e8d523e2025d88b2a05e",
+          "bytes": 5446,
+          "lines": 38
+        }
+      ],
+      "remote": {}
+    },
+    {
+      "skill": "orchestrate",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/orchestrate/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "6a037f044f676a4a9f32284329a3dae7fbf66d9fb49ec301634a279b8ccae6ae",
+          "bytes": 5263,
+          "lines": 54
+        }
+      ],
+      "remote": {
+        "custom_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/orchestrate/main/orchestrate/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/orchestrate__custom_current.md",
+          "sha256": "6a037f044f676a4a9f32284329a3dae7fbf66d9fb49ec301634a279b8ccae6ae",
+          "bytes": 5263,
+          "lines": 54,
+          "words": 685,
+          "diff_changed_lines_vs_installed": 0,
+          "hash_equal_to_installed": true
+        }
+      }
+    },
+    {
+      "skill": "plugin-creator",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/.system/plugin-creator/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "71b95b8219644f95d633721e7f7cd3c469edfc8fe50f8415d400dfb2d74bc7b9",
+          "bytes": 11467,
+          "lines": 249
+        }
+      ],
+      "remote": {}
+    },
+    {
+      "skill": "review-agent",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/.system/review-agent/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "07079efd0dc76f05fade424e5dfb048dce1de2df7626e1a4f56292a4f3f92228",
+          "bytes": 2661,
+          "lines": 57
+        }
+      ],
+      "remote": {}
+    },
+    {
+      "skill": "security-review",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/security-review/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "8cd029a9bdd8fdf35425039d41e896e343bf75063c4540365e3773c1e3d4009d",
+          "bytes": 12234,
+          "lines": 495
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/security-review/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/security_review__ricardo_fork_current.md",
+          "sha256": "e60a179eac26386cfc72d4bdebbe280f94a2d94ed889d6e221edbf1939f944d4",
+          "bytes": 12222,
+          "lines": 494,
+          "words": 1679,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/security-review/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/security_review__upstream_current.md",
+          "sha256": "fe6f9151fb15c1dffd47a55080c3ad147af7c95dd0ad3714735dec6824b060b7",
+          "bytes": 12493,
+          "lines": 504,
+          "words": 1716,
+          "diff_changed_lines_vs_installed": 17,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/security-review/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "8cd029a9bdd8fdf35425039d41e896e343bf75063c4540365e3773c1e3d4009d",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "skill-creator",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/.system/skill-creator/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66",
+          "bytes": 15311,
+          "lines": 229
+        }
+      ],
+      "remote": {}
+    },
+    {
+      "skill": "skill-installer",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/.system/skill-installer/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "d68b77e5bbb34dedab89d134da52855f140fc4b4299b80104f534e3b9e98f8ee",
+          "bytes": 3367,
+          "lines": 58
+        }
+      ],
+      "remote": {}
+    },
+    {
+      "skill": "strategic-compact",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/strategic-compact/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "c83c4c9d60d30d508bbd2bf0c6ffa724b5fdac679addd4828b268892dc39dc1b",
+          "bytes": 4043,
+          "lines": 103
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/strategic-compact/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/strategic_compact__ricardo_fork_current.md",
+          "sha256": "bab8749c044636ae3de0f42e0cd79f681755c76a075907b6a2d19f46951935f0",
+          "bytes": 4031,
+          "lines": 102,
+          "words": 571,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/strategic-compact/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/strategic_compact__upstream_current.md",
+          "sha256": "520148d566ff92a94da8890a8418d48107318edf22cc0b8e9e634609292bcd85",
+          "bytes": 7687,
+          "lines": 142,
+          "words": 1101,
+          "diff_changed_lines_vs_installed": 57,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/strategic-compact/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "c83c4c9d60d30d508bbd2bf0c6ffa724b5fdac679addd4828b268892dc39dc1b",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "tdd-workflow",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/tdd-workflow/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "63249998befbdbbf2f7d2f089c9cd7a9912f26ddc8fdf04ab1248c82614b43ac",
+          "bytes": 9787,
+          "lines": 410
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/tdd-workflow/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/tdd_workflow__ricardo_fork_current.md",
+          "sha256": "27cfe7148aeb4385153236aded47ef3c5b2b7a2579ea1fc4b948ff987ce4e2ae",
+          "bytes": 9775,
+          "lines": 409,
+          "words": 1259,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/tdd-workflow/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/tdd_workflow__upstream_current.md",
+          "sha256": "e3a0051a99e82f7047b29a2a98c662d8ef8d0ede186acc085436fced7f2591b7",
+          "bytes": 21462,
+          "lines": 583,
+          "words": 3042,
+          "diff_changed_lines_vs_installed": 189,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/tdd-workflow/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "63249998befbdbbf2f7d2f089c9cd7a9912f26ddc8fdf04ab1248c82614b43ac",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "verification-loop",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/verification-loop/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "01a9ae310ad4426bb05660dda6cefdeaac9513417585c09c8bb1b94738649a78",
+          "bytes": 2491,
+          "lines": 126
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/verification-loop/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/verification_loop__ricardo_fork_current.md",
+          "sha256": "abe40a95fc1fe7d5ff47ed2bab27600f160871e487fb1698546b0c80e45b1fbb",
+          "bytes": 2479,
+          "lines": 125,
+          "words": 391,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/verification-loop/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/verification_loop__upstream_current.md",
+          "sha256": "f0d56107f79e607d4de6c5543b8edfb1b58ab9ae4019b39831689cd91116543e",
+          "bytes": 2625,
+          "lines": 129,
+          "words": 413,
+          "diff_changed_lines_vs_installed": 9,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/verification-loop/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "01a9ae310ad4426bb05660dda6cefdeaac9513417585c09c8bb1b94738649a78",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "video-editing",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/video-editing/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "daa74807d8a53d735392dedadafe2e91dbeba9266d57aa0691308dca106237ef",
+          "bytes": 9691,
+          "lines": 308
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/video-editing/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/video_editing__ricardo_fork_current.md",
+          "sha256": "1523f52a80063308d8d45805ce9b01f27a5ea77b59f1d16bd87e96130d504057",
+          "bytes": 9679,
+          "lines": 307,
+          "words": 1332,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/video-editing/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/video_editing__upstream_current.md",
+          "sha256": "828d210fa227d83dfdc234f89e39b0b2a5ce4883494e3a5049acea754b0986cc",
+          "bytes": 9737,
+          "lines": 311,
+          "words": 1339,
+          "diff_changed_lines_vs_installed": 7,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/video-editing/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "daa74807d8a53d735392dedadafe2e91dbeba9266d57aa0691308dca106237ef",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    },
+    {
+      "skill": "vps-truth-source",
+      "installed": [
+        {
+          "path": "/home/ricardo/.codex/skills/vps-truth-source/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "ab8a73ee956658a242ecf11dd3e8304e9c313b969cb9a18fe43e6b73429bd71d",
+          "bytes": 3047,
+          "lines": 71
+        }
+      ],
+      "remote": {},
+      "local_lineage": {
+        "path": "/home/ricardo/vps-truth",
+        "status": "LIKELY_LINEAGE_NO_REMOTE",
+        "head": "121c5455b764a7ca8c5becfbf8849dc0e06fadf5"
+      }
+    },
+    {
+      "skill": "x-api",
+      "installed": [
+        {
+          "path": "/home/ricardo/.agents/skills/x-api/SKILL.md",
+          "status": "VERIFIED",
+          "sha256": "eeee3fc92c629ceba838bbc77a3af6d31fe6833416d5e7e2e217ed6b90144bb9",
+          "bytes": 6458,
+          "lines": 230
+        }
+      ],
+      "remote": {
+        "ricardo_fork_current": {
+          "url": "https://raw.githubusercontent.com/ricardoakinaga-dev/everything-claude-code/main/.agents/skills/x-api/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/x_api__ricardo_fork_current.md",
+          "sha256": "dfa8ab9d533c7930ac2836bda618349a304ab1676d5c66a0b8d806f5acedef0c",
+          "bytes": 6446,
+          "lines": 229,
+          "words": 725,
+          "diff_changed_lines_vs_installed": 1,
+          "hash_equal_to_installed": false
+        },
+        "upstream_current": {
+          "url": "https://raw.githubusercontent.com/affaan-m/ECC/main/skills/x-api/SKILL.md",
+          "http_status": 200,
+          "path": "data/provenance-evidence/raw/x_api__upstream_current.md",
+          "sha256": "1316fb056cc7671fcba367eee5b375ba80b678e1601ffedb15b1c946d06ae8cb",
+          "bytes": 6695,
+          "lines": 235,
+          "words": 760,
+          "diff_changed_lines_vs_installed": 7,
+          "hash_equal_to_installed": false
+        }
+      },
+      "local_source_snapshot": {
+        "path": "/home/ricardo/everything-claude-code-codex-install/.agents/skills/x-api/SKILL.md",
+        "status": "VERIFIED",
+        "sha256": "eeee3fc92c629ceba838bbc77a3af6d31fe6833416d5e7e2e217ed6b90144bb9",
+        "hash_equal_to_installed": true,
+        "commit": "8bdf88e5ad8877bcd00a4aba7ccbfb50f235f10f"
+      }
+    }
+  ],
+  "raw_content_note": "A 404 is preserved as .error and means path not found at the checked ref; an API 403 is preserved as the rate-limit body. No remote repository was written.",
+  "source_immutability": "No source repository or installed Skill was modified by this collector."
+}

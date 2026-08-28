@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "scenarios": [
+    {
+      "id": "S1",
+      "scale": "SMALL",
+      "prompt": "Change one text label in the UI.",
+      "expected_minimal_skills": [],
+      "forbidden_by_default": [
+        "engineering-framework",
+        "orchestrate",
+        "gauntlet-loop",
+        "deep-research"
+      ],
+      "evidence_status": "INFERRED",
+      "context_budget_words": 3500
+    },
+    {
+      "id": "S2",
+      "scale": "MEDIUM",
+      "prompt": "Fix the authentication bug and verify the entire flow.",
+      "expected_minimal_skills": [
+        "security-review",
+        "verification-loop",
+        "e2e-testing"
+      ],
+      "forbidden_by_default": [
+        "tdd-workflow"
+      ],
+      "evidence_status": "INFERRED",
+      "context_budget_words": 8000
+    },
+    {
+      "id": "S3",
+      "scale": "MEDIUM",
+      "prompt": "Add a paginated /api/v1/users endpoint to an existing Next.js app.",
+      "expected_minimal_skills": [
+        "api-design",
+        "backend-patterns",
+        "security-review",
+        "verification-loop"
+      ],
+      "forbidden_by_default": [
+        "tdd-workflow"
+      ],
+      "evidence_status": "INFERRED",
+      "context_budget_words": 8000
+    },
+    {
+      "id": "S4",
+      "scale": "SMALL",
+      "prompt": "Find current X API pricing and cite authoritative sources.",
+      "expected_minimal_skills": [
+        "exa-search"
+      ],
+      "forbidden_by_default": [],
+      "evidence_status": "INFERRED",
+      "context_budget_words": 3500
+    },
+    {
+      "id": "S5",
+      "scale": "LARGE",
+      "prompt": "Prepare a production-ready thorough review of this multi-file change.",
+      "expected_minimal_skills": [
+        "gauntlet-loop",
+        "verification-loop"
+      ],
+      "forbidden_by_default": [
+        "orchestrate",
+        "security-review"
+      ],
+      "evidence_status": "INFERRED",
+      "context_budget_words": 14000
+    }
+  ]
+}

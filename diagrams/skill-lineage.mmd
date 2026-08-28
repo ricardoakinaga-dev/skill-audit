@@ -1,0 +1,18 @@
+flowchart TB
+  U[affaan-m/ECC
+upstream] --> F[ricardoakinaga-dev/everything-claude-code
+formal fork]
+  F --> S[local shallow snapshot
+8bdf88e]
+  S --> I[installed .agents Skills
+exact body hashes]
+  C1[ricardoakinaga-dev/engineering-framework
+non-fork custom] --> I1[installed engineering-framework
+.agents + .codex]
+  C2[ricardoakinaga-dev/orchestrate
+non-fork custom] --> I2[installed orchestrate]
+  C3[ricardoakinaga-dev/gauntlet-loop
+non-fork custom] --> I3[installed gauntlet-loop]
+  X[unknown/local source] -.-> U1[elevenlabs-api / graphic-creation]
+  V[local /home/ricardo/vps-truth
+no remote] -. likely lineage .-> I4[vps-truth-source]

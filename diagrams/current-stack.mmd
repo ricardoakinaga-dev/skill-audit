@@ -1,0 +1,90 @@
+flowchart TB
+  Runtime["Codex CLI 0.150.1"]
+  subgraph SYS["SYSTEM_BUNDLE"]
+    SYS_imagegen["imagegen"]
+    Runtime --> SYS_imagegen
+    SYS_openai_docs["openai-docs"]
+    Runtime --> SYS_openai_docs
+    SYS_plugin_creator["plugin-creator"]
+    Runtime --> SYS_plugin_creator
+    SYS_review_agent["review-agent"]
+    Runtime --> SYS_review_agent
+    SYS_skill_creator["skill-creator"]
+    Runtime --> SYS_skill_creator
+    SYS_skill_installer["skill-installer"]
+    Runtime --> SYS_skill_installer
+  end
+  subgraph AG["AGENTS_USER_ROOT"]
+    AG_api_design["api-design"]
+    Runtime --> AG_api_design
+    AG_article_writing["article-writing"]
+    Runtime --> AG_article_writing
+    AG_backend_patterns["backend-patterns"]
+    Runtime --> AG_backend_patterns
+    AG_bun_runtime["bun-runtime"]
+    Runtime --> AG_bun_runtime
+    AG_claude_api["claude-api"]
+    Runtime --> AG_claude_api
+    AG_coding_standards["coding-standards"]
+    Runtime --> AG_coding_standards
+    AG_content_engine["content-engine"]
+    Runtime --> AG_content_engine
+    AG_crosspost["crosspost"]
+    Runtime --> AG_crosspost
+    AG_deep_research["deep-research"]
+    Runtime --> AG_deep_research
+    AG_dmux_workflows["dmux-workflows"]
+    Runtime --> AG_dmux_workflows
+    AG_documentation_lookup["documentation-lookup"]
+    Runtime --> AG_documentation_lookup
+    AG_e2e_testing["e2e-testing"]
+    Runtime --> AG_e2e_testing
+    AG_engineering_framework["engineering-framework"]
+    Runtime --> AG_engineering_framework
+    AG_eval_harness["eval-harness"]
+    Runtime --> AG_eval_harness
+    AG_everything_claude_code_conventions["everything-claude-code-conventions"]
+    Runtime --> AG_everything_claude_code_conventions
+    AG_exa_search["exa-search"]
+    Runtime --> AG_exa_search
+    AG_fal_ai_media["fal-ai-media"]
+    Runtime --> AG_fal_ai_media
+    AG_frontend_patterns["frontend-patterns"]
+    Runtime --> AG_frontend_patterns
+    AG_frontend_slides["frontend-slides"]
+    Runtime --> AG_frontend_slides
+    AG_investor_materials["investor-materials"]
+    Runtime --> AG_investor_materials
+    AG_investor_outreach["investor-outreach"]
+    Runtime --> AG_investor_outreach
+    AG_market_research["market-research"]
+    Runtime --> AG_market_research
+    AG_nextjs_turbopack["nextjs-turbopack"]
+    Runtime --> AG_nextjs_turbopack
+    AG_security_review["security-review"]
+    Runtime --> AG_security_review
+    AG_strategic_compact["strategic-compact"]
+    Runtime --> AG_strategic_compact
+    AG_tdd_workflow["tdd-workflow"]
+    Runtime --> AG_tdd_workflow
+    AG_verification_loop["verification-loop"]
+    Runtime --> AG_verification_loop
+    AG_video_editing["video-editing"]
+    Runtime --> AG_video_editing
+    AG_x_api["x-api"]
+    Runtime --> AG_x_api
+  end
+  subgraph CX["CODEX_USER_ROOT"]
+    CX_elevenlabs_api["elevenlabs-api"]
+    Runtime --> CX_elevenlabs_api
+    CX_gauntlet_loop["gauntlet-loop"]
+    Runtime --> CX_gauntlet_loop
+    CX_graphic_creation["graphic-creation"]
+    Runtime --> CX_graphic_creation
+    CX_orchestrate["orchestrate"]
+    Runtime --> CX_orchestrate
+    CX_vps_truth_source["vps-truth-source"]
+    Runtime --> CX_vps_truth_source
+  end
+  Note["Same name is not merged; engineering-framework appears in both user roots"]
+  Runtime -.-> Note

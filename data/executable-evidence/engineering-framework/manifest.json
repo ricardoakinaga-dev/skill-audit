@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "captured_at": "2026-08-28T04:19:35.468264+00:00",
+  "purpose": "Freeze executable evidence cited by the audit; this is package evidence, not universal model-quality evidence.",
+  "environment": {
+    "codex_version": "codex-cli 0.150.1",
+    "python": "3.12.3",
+    "bytecode_disabled": true
+  },
+  "source_skill_hashes": {
+    "agents": {
+      "path": "/home/ricardo/.agents/skills/engineering-framework/SKILL.md",
+      "sha256": "07bd0b05f21561bd8380eecc54a89a96cfcd472b77b6f76b44dfbb149eaff784",
+      "bytes": 11413
+    },
+    "codex": {
+      "path": "/home/ricardo/.codex/skills/engineering-framework/SKILL.md",
+      "sha256": "07bd0b05f21561bd8380eecc54a89a96cfcd472b77b6f76b44dfbb149eaff784",
+      "bytes": 11413
+    }
+  },
+  "checks": [
+    {
+      "key": "doctor-agents",
+      "command": "python3 /home/ricardo/.agents/skills/engineering-framework/scripts/doctor.py --root /home/ricardo/.agents/skills/engineering-framework",
+      "cwd": "/home/ricardo/Área de trabalho/skill-audit",
+      "exit_status": 0,
+      "stdout_path": "data/executable-evidence/engineering-framework/doctor-agents.stdout.txt",
+      "stderr_path": "data/executable-evidence/engineering-framework/doctor-agents.stderr.txt",
+      "stdout_sha256": "be1b4a8f64896c54e8cdc8c4f0de2f8adf4043797a0579fbf2102332b1d3732c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 3386,
+      "stderr_bytes": 0,
+      "captured_at": "2026-08-28T04:18:47.451011+00:00"
+    },
+    {
+      "key": "doctor-codex",
+      "command": "python3 /home/ricardo/.codex/skills/engineering-framework/scripts/doctor.py --root /home/ricardo/.codex/skills/engineering-framework",
+      "cwd": "/home/ricardo/Área de trabalho/skill-audit",
+      "exit_status": 0,
+      "stdout_path": "data/executable-evidence/engineering-framework/doctor-codex.stdout.txt",
+      "stderr_path": "data/executable-evidence/engineering-framework/doctor-codex.stderr.txt",
+      "stdout_sha256": "be1b4a8f64896c54e8cdc8c4f0de2f8adf4043797a0579fbf2102332b1d3732c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 3386,
+      "stderr_bytes": 0,
+      "captured_at": "2026-08-28T04:18:48.429236+00:00"
+    },
+    {
+      "key": "evals-agents",
+      "command": "python3 scripts/run_evals.py",
+      "cwd": "/home/ricardo/.agents/skills/engineering-framework",
+      "exit_status": 0,
+      "stdout_path": "data/executable-evidence/engineering-framework/evals-agents.stdout.txt",
+      "stderr_path": "data/executable-evidence/engineering-framework/evals-agents.stderr.txt",
+      "stdout_sha256": "67b1f3d915986ec15d72cdec3d621ef77b600eebdacdeece7bbdaa7d1b1d4123",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 539,
+      "stderr_bytes": 0,
+      "captured_at": "2026-08-28T04:18:48.549121+00:00"
+    },
+    {
+      "key": "unit-tests-agents",
+      "command": "python3 -m unittest discover -s tests -v",
+      "cwd": "/home/ricardo/.agents/skills/engineering-framework",
+      "exit_status": 0,
+      "stdout_path": "data/executable-evidence/engineering-framework/unit-tests-agents.stdout.txt",
+      "stderr_path": "data/executable-evidence/engineering-framework/unit-tests-agents.stderr.txt",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "a51d5ac50cfc6efe66137a46fb8f6259b324d55f138f9c4a7e1ae679648d7348",
+      "stdout_bytes": 0,
+      "stderr_bytes": 34342,
+      "captured_at": "2026-08-28T04:19:35.467838+00:00"
+    }
+  ],
+  "interpretation": {
+    "doctor": "deterministic package contract/health output",
+    "evals": "static contract eval output; WARN means forward model eval was not run",
+    "unit_tests": "package test suite output",
+    "not_proven": "These checks do not prove that a model follows the Skill or that the Skill improves every task."
+  }
+}

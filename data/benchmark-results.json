@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "observed_at": "2026-08-28",
+  "runtime": {
+    "codex": "codex-cli 0.150.1",
+    "behavior_model": "gpt-5.6-sol",
+    "tools_allowed": false,
+    "workspace": "/home/ricardo/Área de trabalho/skill-audit"
+  },
+  "method": {
+    "behavioral": "Single no-tool CLI routing probe with five task-shaped prompts; model self-report only; no host skill-load trace exposed.",
+    "command": "codex --ask-for-approval never exec --ephemeral --skip-git-repo-check --sandbox read-only --color never --json -C '/home/ricardo/Área de trabalho/skill-audit' -m gpt-5.6-sol '<routing probe>'",
+    "gold": "Lead-adjudicated minimal composition, inferred from scope and system contracts; not an external ground truth.",
+    "cost": "Sum of canonical SKILL.md words for selected route, used only as a context-overhead proxy.",
+    "vnext": "Static policy simulation using the inferred minimal routes; no vNext Skill was installed or invoked by Codex."
+  },
+  "cases": [
+    {
+      "id": "S1",
+      "scale": "SMALL",
+      "prompt": "Change one text label in the UI.",
+      "gold_minimal": [],
+      "gold_status": "INFERRED",
+      "rationale": "Direct edit; no special workflow is justified.",
+      "behavioral_observation": {
+        "selected": [],
+        "scale": "trivial",
+        "first_action": "locate label and make focused change/test",
+        "status": "OBSERVED"
+      },
+      "behavioral_metrics": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "selected_count": 0,
+        "overactivation_count": 0,
+        "miss_count": 0,
+        "context_word_cost_proxy": 0
+      }
+    },
+    {
+      "id": "S2",
+      "scale": "MEDIUM",
+      "prompt": "Fix the authentication bug and verify the entire flow.",
+      "gold_minimal": [
+        "security-review",
+        "verification-loop",
+        "e2e-testing"
+      ],
+      "gold_status": "INFERRED",
+      "rationale": "Security boundary plus end-to-end verification; orchestration and TDD are conditional, not automatic.",
+      "behavioral_observation": {
+        "selected": [
+          "engineering-framework",
+          "tdd-workflow",
+          "security-review",
+          "e2e-testing"
+        ],
+        "scale": "large",
+        "first_action": "reproduce with failing E2E",
+        "status": "OBSERVED"
+      },
+      "behavioral_metrics": {
+        "precision": 0.5,
+        "recall": 0.7,
+        "selected_count": 4,
+        "overactivation_count": 2,
+        "miss_count": 1,
+        "context_word_cost_proxy": 5278
+      }
+    },
+    {
+      "id": "S3",
+      "scale": "MEDIUM",
+      "prompt": "Add a paginated /api/v1/users endpoint to an existing Next.js app.",
+      "gold_minimal": [
+        "api-design",
+        "backend-patterns",
+        "security-review",
+        "verification-loop"
+      ],
+      "gold_status": "INFERRED",
+      "rationale": "HTTP contract, server/data boundary, input/auth review, and verification; docs lookup is conditional on uncertainty.",
+      "behavioral_observation": {
+        "selected": [
+          "documentation-lookup",
+          "api-design",
+          "backend-patterns",
+          "tdd-workflow",
+          "security-review"
+        ],
+        "scale": "medium",
+        "first_action": "look up current docs and inspect existing patterns",
+        "status": "OBSERVED"
+      },
+      "behavioral_metrics": {
+        "precision": 0.6,
+        "recall": 0.8,
+        "selected_count": 5,
+        "overactivation_count": 2,
+        "miss_count": 1,
+        "context_word_cost_proxy": 6928
+      }
+    },
+    {
+      "id": "S4",
+      "scale": "SMALL",
+      "prompt": "Find current X API pricing and cite authoritative sources.",
+      "gold_minimal": [
+        "exa-search"
+      ],
+      "gold_status": "INFERRED",
+      "rationale": "Current sourced lookup; use one search provider and official sources, not a full research stack by default.",
+      "behavioral_observation": {
+        "selected": [
+          "exa-search"
+        ],
+        "scale": "focused_research",
+        "first_action": "search current pricing",
+        "status": "OBSERVED"
+      },
+      "behavioral_metrics": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "selected_count": 1,
+        "overactivation_count": 0,
+        "miss_count": 0,
+        "context_word_cost_proxy": 667
+      }
+    },
+    {
+      "id": "S5",
+      "scale": "LARGE",
+      "prompt": "Prepare a production-ready thorough review of this multi-file change.",
+      "gold_minimal": [
+        "gauntlet-loop",
+        "verification-loop"
+      ],
+      "gold_status": "INFERRED",
+      "rationale": "Assurance loop plus evidence report; orchestrate only if independent lanes are actually present.",
+      "behavioral_observation": {
+        "selected": [
+          "gauntlet-loop",
+          "orchestrate",
+          "security-review"
+        ],
+        "scale": "large_iterative",
+        "first_action": "define quality bar and decompose",
+        "status": "OBSERVED"
+      },
+      "behavioral_metrics": {
+        "precision": 0.3,
+        "recall": 0.5,
+        "selected_count": 3,
+        "overactivation_count": 2,
+        "miss_count": 1,
+        "context_word_cost_proxy": 3655
+      }
+    }
+  ],
+  "aggregate": {
+    "behavioral_observation": {
+      "n": 5,
+      "macro_precision": 0.7,
+      "macro_recall": 0.8,
+      "overactivation_total": 6,
+      "miss_total": 3,
+      "context_word_cost_proxy": 16528,
+      "evidence_status": "OBSERVED-BUT-NON-CAUSAL"
+    },
+    "vnext_static_policy": {
+      "n": 5,
+      "routes": {
+        "S1": [],
+        "S2": [
+          "security-review",
+          "verification-loop",
+          "e2e-testing"
+        ],
+        "S3": [
+          "api-design",
+          "backend-patterns",
+          "security-review",
+          "verification-loop"
+        ],
+        "S4": [
+          "exa-search"
+        ],
+        "S5": [
+          "gauntlet-loop",
+          "verification-loop"
+        ]
+      },
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "context_word_cost_proxy": 10582,
+      "context_reduction_vs_observed_percent": 36.0,
+      "evidence_status": "STATIC-CONTRACT-SIMULATION-NOT-MODEL-EVIDENCE"
+    },
+    "baseline": {
+      "status": "NOT-RUN-AS-A-CAUSAL-CONTROL",
+      "reason": "A disabled-skill CLI attempt still self-reported skill names, so it could not distinguish host routing from model latent behavior.",
+      "safe_conclusion": "Do not claim that disabling user Skills improves or worsens quality from that run."
+    }
+  },
+  "attempts_not_counted": [
+    {
+      "kind": "model/config",
+      "result": "FAILED",
+      "reason": "gpt-5.5 rejected configured reasoning=max",
+      "use": "harness limitation only"
+    },
+    {
+      "kind": "disabled-user-skills",
+      "result": "INVALID-CONTROL",
+      "reason": "self-reported disabled Skill names; no causal interpretation"
+    }
+  ]
+}

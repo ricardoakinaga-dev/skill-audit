@@ -1,0 +1,8 @@
+[PASS] EVAL_COUNT: scenario count 21 >= 18
+[PASS] EVAL_NEGATIVE_COVERAGE: all ten prohibited behaviors are covered
+[PASS] EVAL_REQUIRED_COVERAGE: all mandated edge-case coverage tags are present
+[PASS] EVAL_MANDATED: all six mandated prompt examples are present
+[PASS] EVAL_CANONICAL: every canonical known-good decision passes its oracle
+[PASS] EVAL_HARNESS: every embedded known-bad decision is rejected
+[WARN] FORWARD_NOT_RUN: static contract evals passed; no forward-model decision file was supplied
+RESULT WARN (pass=6 warn=1 fail=0)

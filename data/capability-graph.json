@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "observed_at": "2026-08-28",
+  "nodes": [
+    {
+      "id": "control.director",
+      "kind": "control-plane",
+      "skills": [
+        "engineering-framework"
+      ]
+    },
+    {
+      "id": "control.orchestration",
+      "kind": "control-plane",
+      "skills": [
+        "orchestrate",
+        "dmux-workflows"
+      ]
+    },
+    {
+      "id": "control.context",
+      "kind": "control-plane",
+      "skills": [
+        "strategic-compact"
+      ]
+    },
+    {
+      "id": "quality.tdd",
+      "kind": "quality",
+      "skills": [
+        "tdd-workflow"
+      ]
+    },
+    {
+      "id": "quality.verification",
+      "kind": "quality",
+      "skills": [
+        "verification-loop"
+      ]
+    },
+    {
+      "id": "quality.assurance",
+      "kind": "assurance",
+      "skills": [
+        "gauntlet-loop",
+        "eval-harness",
+        "review-agent"
+      ]
+    },
+    {
+      "id": "quality.security",
+      "kind": "quality",
+      "skills": [
+        "security-review"
+      ]
+    },
+    {
+      "id": "quality.e2e",
+      "kind": "quality",
+      "skills": [
+        "e2e-testing"
+      ]
+    },
+    {
+      "id": "engineering.api",
+      "kind": "engineering",
+      "skills": [
+        "api-design"
+      ]
+    },
+    {
+      "id": "engineering.backend",
+      "kind": "engineering",
+      "skills": [
+        "backend-patterns"
+      ]
+    },
+    {
+      "id": "engineering.frontend",
+      "kind": "engineering",
+      "skills": [
+        "frontend-patterns",
+        "nextjs-turbopack",
+        "bun-runtime"
+      ]
+    },
+    {
+      "id": "research.providers",
+      "kind": "research",
+      "skills": [
+        "exa-search",
+        "documentation-lookup",
+        "openai-docs"
+      ]
+    },
+    {
+      "id": "research.synthesis",
+      "kind": "research",
+      "skills": [
+        "deep-research",
+        "market-research"
+      ]
+    },
+    {
+      "id": "creative.content",
+      "kind": "creative",
+      "skills": [
+        "article-writing",
+        "content-engine",
+        "crosspost"
+      ]
+    },
+    {
+      "id": "creative.media",
+      "kind": "creative",
+      "skills": [
+        "imagegen",
+        "graphic-creation",
+        "fal-ai-media",
+        "video-editing",
+        "frontend-slides",
+        "elevenlabs-api"
+      ]
+    },
+    {
+      "id": "integrations",
+      "kind": "integration",
+      "skills": [
+        "x-api",
+        "claude-api",
+        "plugin-creator",
+        "skill-installer"
+      ]
+    },
+    {
+      "id": "operations",
+      "kind": "operations",
+      "skills": [
+        "vps-truth-source"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "control.director",
+      "to": "control.orchestration",
+      "relation": "hands execution graph to"
+    },
+    {
+      "from": "control.director",
+      "to": "quality.verification",
+      "relation": "sets acceptance/verification target"
+    },
+    {
+      "from": "control.orchestration",
+      "to": "engineering.api",
+      "relation": "delegates when parallel/large"
+    },
+    {
+      "from": "control.orchestration",
+      "to": "quality.assurance",
+      "relation": "requests independent review"
+    },
+    {
+      "from": "quality.tdd",
+      "to": "quality.verification",
+      "relation": "produces tests/evidence consumed by"
+    },
+    {
+      "from": "quality.verification",
+      "to": "quality.assurance",
+      "relation": "verification report consumed by"
+    },
+    {
+      "from": "quality.security",
+      "to": "quality.verification",
+      "relation": "security gates are verified"
+    },
+    {
+      "from": "quality.e2e",
+      "to": "quality.verification",
+      "relation": "E2E evidence feeds"
+    },
+    {
+      "from": "engineering.api",
+      "to": "engineering.backend",
+      "relation": "HTTP contract informs implementation"
+    },
+    {
+      "from": "research.providers",
+      "to": "research.synthesis",
+      "relation": "sources feed synthesis"
+    },
+    {
+      "from": "creative.content",
+      "to": "integrations",
+      "relation": "content may be distributed through"
+    },
+    {
+      "from": "creative.media",
+      "to": "integrations",
+      "relation": "provider boundary"
+    },
+    {
+      "from": "creative.content",
+      "to": "missing.brand-voice",
+      "relation": "references absent capability"
+    },
+    {
+      "from": "creative.media",
+      "to": "missing.videodb",
+      "relation": "references absent capability"
+    },
+    {
+      "from": "creative.media",
+      "to": "missing.liquid-glass-design",
+      "relation": "references absent capability"
+    },
+    {
+      "from": "control.context",
+      "to": "missing.continuous-learning",
+      "relation": "references absent capability"
+    },
+    {
+      "from": "integrations",
+      "to": "missing.connections-optimizer",
+      "relation": "x-api references absent capability"
+    },
+    {
+      "from": "native.multi_agent",
+      "to": "control.orchestration",
+      "relation": "native capability overlaps policy"
+    },
+    {
+      "from": "native.web",
+      "to": "research.providers",
+      "relation": "native tool overlaps provider routing"
+    },
+    {
+      "from": "native.image_generation",
+      "to": "creative.media",
+      "relation": "native capability overlaps media guidance"
+    },
+    {
+      "from": "native.context_management",
+      "to": "control.context",
+      "relation": "native capability overlaps compaction guidance"
+    }
+  ],
+  "missing_nodes": [
+    {
+      "id": "missing.brand-voice",
+      "status": "UNKNOWN"
+    },
+    {
+      "id": "missing.videodb",
+      "status": "UNKNOWN"
+    },
+    {
+      "id": "missing.continuous-learning",
+      "status": "UNKNOWN"
+    },
+    {
+      "id": "missing.liquid-glass-design",
+      "status": "UNKNOWN"
+    },
+    {
+      "id": "missing.connections-optimizer",
+      "status": "UNKNOWN"
+    }
+  ]
+}

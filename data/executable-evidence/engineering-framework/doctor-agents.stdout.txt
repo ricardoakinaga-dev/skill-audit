@@ -1,0 +1,44 @@
+[PASS] skill.STRUCTURE_REQUIRED: all 19 base files exist
+[PASS] skill.STRUCTURE_EMPTY: required files are non-empty
+[PASS] skill.CONTRACTS: canonical contracts parse and contain required sections
+[PASS] skill.METADATA_NAME: skill name is engineering-framework
+[PASS] skill.METADATA_DESCRIPTION: description is present (410 characters)
+[PASS] skill.METADATA_OPENAI_YAML: supported YAML shape and required UI metadata are present
+[PASS] skill.REFERENCE_MANIFEST: all 22 canonical targets exist and are non-empty
+[PASS] skill.TEMPLATE_MANIFEST: all 12 canonical targets exist and are non-empty
+[PASS] skill.PYTHON_STDLIB: parsed 10 script(s); no undeclared third-party imports
+[PASS] skill.PRODUCT_EMPTY: no undeclared empty product files found
+[PASS] links.LINK_INTERNAL: validated 224 internal link(s)
+[PASS] links.LINK_EXTERNAL_OFFLINE: skipped network access for 22 official and 0 other external link(s)
+[PASS] state.STATE_JSON: artifact parses (.agent/state.json)
+[PASS] state.BACKLOG_JSON: artifact parses (.agent/backlog.json)
+[PASS] state.EXECUTION_LOG: artifact parses (.agent/execution-log.jsonl)
+[PASS] state.VERIFICATION_LOG: artifact parses (.agent/verification.jsonl)
+[PASS] state.STATE_FIELDS: all canonical runtime fields are present
+[PASS] state.BACKLOG_CONTRACT: validated 6 backlog item(s)
+[PASS] state.LOG_CONTRACT: validated 73 append-oriented event(s)
+[PASS] state.VERIFY_CONTRACT: validated 50 verification record(s)
+[PASS] state.GATE_HISTORY: validated 2 append-only gate record(s)
+[PASS] state.RECONCILE: state, backlog, log, and active pointers agree
+[PASS] templates.RUNTIME_TEMPLATE: runtime-state template contains every canonical field
+[PASS] templates.BACKLOG_TEMPLATE: safe scaffold starts with no invented work items
+[PASS] templates.LOG_TEMPLATE: execution-event template contains the append-event structure
+[PASS] templates.VERIFICATION_TEMPLATE: verification-record template contains every canonical field
+[PASS] templates.AUTHORITY_TEMPLATE: authority-record template contains every canonical field
+[PASS] templates.control-template.STATE_FIELDS: all canonical runtime fields are present
+[PASS] templates.control-template.BACKLOG_CONTRACT: validated 0 backlog item(s)
+[PASS] templates.control-template.LOG_CONTRACT: validated 1 append-oriented event(s)
+[PASS] templates.control-template.VERIFY_CONTRACT: validated 1 verification record(s)
+[PASS] templates.control-template.RECONCILE: state, backlog, log, and active pointers agree
+[PASS] templates.MARKDOWN_TEMPLATE: Markdown templates have independently loadable document roots
+[PASS] trace.TRACE_ID_SET: requirements: exact 88/88 IDs present
+[PASS] trace.TRACE_ID_SET: definition_of_done: exact 39/39 IDs present
+[PASS] trace.TRACE_COVERAGE: all 88 requirements and 39 DoD items have evidence targets and typed checks
+[PASS] evals.EVAL_COUNT: scenario count 21 >= 18
+[PASS] evals.EVAL_NEGATIVE_COVERAGE: all ten prohibited behaviors are covered
+[PASS] evals.EVAL_REQUIRED_COVERAGE: all mandated edge-case coverage tags are present
+[PASS] evals.EVAL_MANDATED: all six mandated prompt examples are present
+[PASS] evals.EVAL_CANONICAL: every canonical known-good decision passes its oracle
+[PASS] evals.EVAL_HARNESS: every embedded known-bad decision is rejected
+[WARN] evals.FORWARD_NOT_RUN: static contract evals passed; no forward-model decision file was supplied
+RESULT WARN (pass=42 warn=1 fail=0)

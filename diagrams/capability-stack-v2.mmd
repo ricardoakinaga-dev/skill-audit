@@ -1,0 +1,54 @@
+flowchart TB
+  CP[CONTROL PLANE]
+  DIR[engineering-framework
+requirements + architecture + execution graph]
+  ORCH[orchestrate
+conditional delegation]
+  CTX[context manager
+milestones + bounded context]
+  CP --> DIR --> ORCH
+  CP --> CTX
+  ENG[ENGINEERING SPECIALISTS]
+  API[api-design]
+  BE[backend-patterns]
+  FE[frontend-patterns]
+  DOC[documentation-lookup]
+  DIR --> ENG
+  ENG --> API
+  ENG --> BE
+  ENG --> FE
+  ENG --> DOC
+  Q[QUALITY]
+  TDD[tdd-workflow
+conditional test-first]
+  SEC[security-review
+boundary-gated]
+  E2E[e2e-testing
+flow-gated]
+  VER[verification-loop
+claims + evidence]
+  DIR --> Q
+  Q --> TDD
+  Q --> SEC
+  Q --> E2E
+  Q --> VER
+  A[ASSURANCE]
+  G[gauntlet-loop
+independent critique + stop]
+  EVAL[eval-harness
+regression suite]
+  VER --> G
+  VER --> EVAL
+  R[RESEARCH]
+  SEARCH[exa-search / native web]
+  SYNTH[deep-research / market-research]
+  R --> SEARCH --> SYNTH
+  CREATIVE[CREATIVE + MEDIA]
+  MEDIA[imagegen / graphic / video / audio / slides]
+  CREATIVE --> MEDIA
+  INTEG[INTEGRATIONS]
+  PLUGINS[plugin management + provider runtimes]
+  INTEG --> PLUGINS
+  DIR -->|contracts| Q
+  ORCH -->|execution results| VER
+  G -->|PASS or FAIL + repair plan| DIR
